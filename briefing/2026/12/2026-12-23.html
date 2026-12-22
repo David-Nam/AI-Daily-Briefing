@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="briefing:date" content="2026-12-23">
+<meta name="briefing:window" content="12/22(화) 06:00 → 12/23(수) 06:00 KST · 26건">
+<meta name="briefing:highlight" content="미 하원, 칩 수출통제법 331대 0 통과…펌웨어 방식도 인정하는 우회 방지 장치 의무화, 이제 트럼프 서명만 남음">
+<meta name="briefing:highlight" content="ESP-IDF에도 들어가는 BLE 스택 NimBLE 등에서 취약점 16건 공개…passkey 없이 &#x27;인증된&#x27; 페어링 가능, 1.11.0에서 수정">
+<meta name="briefing:highlight" content="PyMilvus 3.0.6, 공식 릴리스 경로로 자격증명 탈취 코드 약 32분 배포…AI 코딩 도구 인증 정보도 표적">
+<title>AI Daily Briefing — 2026-12-23</title>
+<style>
+:root{--bg:#f6f6f3;--card:#fff;--fg:#1d1d1f;--body:#33343a;--sub:#6b6b70;--line:#e3e3df;--acc:#2f5bd3;--glance:#eef2fd}
+@media (prefers-color-scheme:dark){:root{--bg:#141416;--card:#1e1e21;--fg:#ececef;--body:#cfd0d6;--sub:#9a9aa1;--line:#333338;--acc:#86a8ff;--glance:#1f2740}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.65 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Segoe UI",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+.wrap{max-width:760px;margin:0 auto;padding:22px 16px 80px}
+header h1{font-size:22px;margin:0 0 4px}
+header .sub{color:var(--sub);font-size:13px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;gap:6px;overflow-x:auto;padding:10px 0;border-bottom:1px solid var(--line);margin-bottom:16px}
+nav a{white-space:nowrap;text-decoration:none;color:var(--fg);font-size:13px;padding:4px 10px;border:1px solid var(--line);border-radius:999px;background:var(--card)}
+nav a span{color:var(--sub)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:14px 0}
+.box h2{font-size:15px;margin:0 0 8px}
+.must ol{margin:0;padding-left:20px}.must li{margin:5px 0;font-weight:600}
+.must a{color:var(--fg);text-decoration:none}.must a:hover{color:var(--acc)}
+.mf{display:inline-block;margin-left:8px;font-weight:400;font-size:12px;color:var(--sub)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+td{padding:6px 4px;border-top:1px solid var(--line);vertical-align:top}
+td a{color:var(--fg);text-decoration:none;font-weight:600;white-space:nowrap}
+td.n{text-align:right;color:var(--sub)}
+section h2{font-size:19px;margin:36px 0 10px;scroll-margin-top:56px}
+.cnt{font-size:13px;color:var(--sub);font-weight:400}
+.flow{border-left:3px solid var(--acc);padding:4px 0 4px 12px;margin-bottom:16px}
+.fl{font-size:12px;font-weight:700;color:var(--acc);letter-spacing:.05em}
+.flow ul{margin:4px 0 0;padding-left:18px}.flow li{margin:2px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0;scroll-margin-top:56px}
+.meta{font-size:12px;color:var(--sub)}
+.kind{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:5px;margin-right:6px}
+.k-news{background:#fff1d6;color:#8a5a00}.k-off{background:#dff3e4;color:#1d6b35}.k-com{background:#e0eefc;color:#1c5a99}.k-blog{background:#ece4fb;color:#5b3a9c}
+@media (prefers-color-scheme:dark){.k-news{background:#3a2e14;color:#f2c46b}.k-off{background:#173322;color:#7fd39a}.k-com{background:#16304a;color:#8cc2ff}.k-blog{background:#2c2242;color:#c3a8f5}}
+.card h3{font-size:17px;line-height:1.45;margin:6px 0 10px}
+.glance{background:var(--glance);border-radius:8px;margin:0 0 12px;padding:9px 12px 9px 28px;font-weight:600;font-size:14.5px}
+.glance li{margin:2px 0}
+.body p{margin:0 0 10px;color:var(--body);font-size:14.5px;line-height:1.75}
+.links{font-size:13px;color:var(--sub);margin-top:4px;padding-top:8px;border-top:1px dashed var(--line)}
+.links a{color:var(--acc)}.lk{font-weight:700;margin-right:2px}.sep{margin:0 8px;color:var(--line)}
+.legend{font-size:12px;color:var(--sub);margin-top:6px}.legend .kind{margin:0 3px 0 8px}
+.none{color:var(--sub)}
+</style></head><body><div class="wrap">
+<header><h1>AI Daily Briefing — 2026-12-23 (수)</h1>
+<div class="sub">기간 12/22(화) 06:00 → 12/23(수) 06:00 KST · 26건</div>
+<div class="legend">출처 구성<span class='kind k-news'>언론</span>8<span class='kind k-off'>공식</span>5<span class='kind k-off'>1차 자료</span>6<span class='kind k-com'>커뮤니티</span>6<span class='kind k-blog'>블로그</span>1</div>
+<div class='sub'>IEDM 세션 24(LLM용 CIM) 발표 후 해설은 이번에도 찾지 못해 ISSCC 2027 프로그램(1-3, 12/21자 초안)을 대신 실음 · GPT-6.2 Cyber(3-2)는 기간 시작 14분 전 발표, 보도는 기간 안 · X·DIGITIMES·The Hill·Lobsters는 막혔고, claude.ai 공유 대화와 OpenWrt GitHub 권고문은 열리지 않아 다른 글로 확인함 · Codex·Cursor·GitHub changelog는 최신본을 보지 못함 · HN 점수는 읽은 시점 기준</div></header>
+<nav><a href="#f1">1. AI 반도체 · CIM/PIM <span>4</span></a><a href="#f2">2. 엣지 AI <span>4</span></a><a href="#f3">3. 펌웨어 · 임베디드 <span>3</span></a><a href="#f4">4. AI로 개발하기 <span>5</span></a><a href="#f5">5. 개발 트렌드 <span>5</span></a><a href="#f6">6. AI 업계 큰 뉴스 <span>5</span></a></nav>
+<div class="box must"><h2>오늘 꼭 볼 것</h2><ol><li><a href="#a1-1">미 하원, 칩 수출통제법 331대 0 통과…펌웨어 방식도 인정하는 우회 방지 장치 의무화, 이제 트럼프 서명만 남음</a><span class="mf">AI 반도체 · CIM/PIM</span></li><li><a href="#a3-1">ESP-IDF에도 들어가는 BLE 스택 NimBLE 등에서 취약점 16건 공개…passkey 없이 &#x27;인증된&#x27; 페어링 가능, 1.11.0에서 수정</a><span class="mf">펌웨어 · 임베디드</span></li><li><a href="#a5-1">PyMilvus 3.0.6, 공식 릴리스 경로로 자격증명 탈취 코드 약 32분 배포…AI 코딩 도구 인증 정보도 표적</a><span class="mf">개발 트렌드</span></li></ol></div>
+<div class="box"><h2>분야별 한 줄</h2><table><tr><td><a href="#f1">1. AI 반도체 · CIM/PIM</a></td><td>S.6088의 허가 기준에는 연산 성능과 함께 메모리 대역폭도 들어감, DRAM 1,400GB/s부터 대상이라 HBM 없이 LPDDR5X를 쓴 추론 칩도 걸릴 수 있음</td><td class="n">4</td></tr><tr><td><a href="#f2">2. 엣지 AI</a></td><td>양자화의 초점이 &#x27;모델 전체를 몇 비트로&#x27;에서 &#x27;텐서마다 몇 비트씩&#x27;으로 이동, 어제 다룬 하드웨어 맞춤 형식 연구에 이어 오늘은 표준 GGUF 파일로 바로 쓸 수 있는 혼합 비트 모델이 등장</td><td class="n">4</td></tr><tr><td><a href="#f3">3. 펌웨어 · 임베디드</a></td><td>하루 사이 나온 펌웨어 보안 소식의 공통점은 입력 길이·반환값 확인 누락, BLE 스택과 공유기 웹 서버에서 같은 유형이 반복</td><td class="n">3</td></tr><tr><td><a href="#f4">4. AI로 개발하기</a></td><td>&#x27;Claude 거부&#x27; 논쟁이 정책 비판에서 실제 작업 중단 사례로 이동: 토크나이저, 자기 사이트 보안 점검, 정수론, 가계도까지 출시 하루 만에 보고</td><td class="n">5</td></tr><tr><td><a href="#f5">5. 개발 트렌드</a></td><td>배포 자동화 계정이 새 공격 지점: PyMilvus는 PyPI 토큰을 뺏기지 않고도 프로젝트 자신의 릴리스 workflow로 악성 버전이 나감, 12/17 다룬 Redis의 악성 workflow 사고와 닮은꼴</td><td class="n">5</td></tr><tr><td><a href="#f6">6. AI 업계 큰 뉴스</a></td><td>Anthropic의 연구 차단 이후 &#x27;개방&#x27;을 앞세운 경쟁이 뚜렷해짐: Mistral은 공개 과학 연구팀, Moonshot은 저가 Flash 모델과 가중치 공개 예고로 같은 틈을 공략</td><td class="n">5</td></tr></table></div>
+
+<section id="f1">
+  <h2>1. AI 반도체 · CIM/PIM <span class="cnt">4건</span></h2>
+  <div class="flow"><div class="fl">흐름</div><ul><li>S.6088의 허가 기준에는 연산 성능과 함께 메모리 대역폭도 들어감, DRAM 1,400GB/s부터 대상이라 HBM 없이 LPDDR5X를 쓴 추론 칩도 걸릴 수 있음</li><li>어제까지의 &#x27;통과 여부&#x27;는 끝났고 쟁점은 트럼프 서명과 중국 맞대응으로 이동, 확인한 보도까지 백악관 입장은 없었고 1/3 의회 회기 종료와 1/10 미중 휴전 만료가 겹침</li><li>엔비디아가 비운 중국 추론 시장을 인텔이 메우려 하지만 같은 법의 허가·물량 조건에 묶이는 구조</li><li>CIM은 IEDM 세션 24 후속 해설이 여전히 없는 대신 ISSCC 2027 프로그램에 CIM 전용 세션과 CIM 기반 SoC 세션이 따로 잡힘, 매크로 효율과 함께 SoC·컴파일러·불량 복구를 내건 논문도 보임</li></ul></div>
+  
+<article class="card" id="a1-1">
+  <div class="meta"><span class="kind k-off">공식</span>12/22 · 미 하원 중국특위</div>
+  <h3>[후속] 美 하원 331대 0으로 칩 수출통제법 통과…트럼프 서명만 남아</h3>
+  <ul class="glance"><li>한국 시각 12/22 오전 6시 34분 표결, 상원안 수정 없이 가결</li><li>우회 방지 장치는 SW·펌웨어·HW·물리 방식 모두 인정</li><li>SK하이닉스 -5.21%, 삼성전자 -3.61%로 마감</li></ul>
+  <div class="body"><p>미 하원이 수출통제 현대화법(S.6088)을 331대 0으로 통과시켰다. 현지 12/21 오후 4시 34분 표결이었고 101명은 투표하지 않았다. 상원안을 고치지 않아 곧바로 대통령에게 간다(VLSI Korea). 블랙웰급 &#x27;제한 칩&#x27;은 중국 판매 허가를 막고, H200급 &#x27;통제 칩&#x27;은 의회에 15일 전 알려야 하며 중국·마카오 물량이 미국 내 출하의 50%를 넘을 수 없다.</p><p>상원 통과 직전 공개된 문구를 보면 허가 대상 칩의 기준에는 연산 성능 외에 DRAM 대역폭 1,400GB/s 이상도 들어간다. 제정 1년 안에 의무화되는 우회 방지 장치는 소프트웨어·펌웨어·하드웨어·물리 방식이 모두 가능하고, 기준 서버와의 응답 시간으로 위치를 재는 ping 방식과 현장 실사가 예시다. 우회가 없음을 확인하지 못하거나 변조 시도가 있으면 상무부에 보고해야 한다. 데이터센터용이 아닌 칩은 빠진다.</p><p>12/22 코스피는 2.21% 내렸지만 증권가는 중국 내 기존 공장이 예외여서 삼성·SK에 미칠 직접 영향은 제한적이라고 봤다(더퍼블릭). 중국 상무부는 내용을 밝히지 않은 채 대응 조치를 예고했고, 미국 반도체산업협회(SIA)는 칩 보안·의회 심사 조항에 &quot;우려가 남는다&quot;고 했다. 확인한 보도까지 백악관은 서명 여부를 밝히지 않았다. TrendForce는 10일 검토 기간이 1/3 의회 회기 종료를 넘기면 서명 없이 폐기(pocket veto)될 수 있다고 짚었다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://chinaselectcommittee.house.gov/media/press-releases/house-passes-moolenaar-backed-export-control-legislation" target="_blank" rel="noopener">하원 중국특위 보도자료</a> · <a href="https://www.tristatehomepage.com/wp-content/uploads/sites/92/2026/12/ECMA-S.6088-Updated-FINAL-2026.12.20-1.pdf" target="_blank" rel="noopener">S.6088 법안 문구(PDF, 미 지역방송 게시본)</a> · <a href="https://www.manufacturingdive.com/news/congress-passes-bill-tightens-chip-export-controls-china-nvidia/886565/" target="_blank" rel="noopener">Manufacturing Dive</a> · <a href="https://www.trendforce.com/news/2026/12/22/news-u-s-house-passes-chip-export-bill-taiwans-asic-ai-server-and-foundry-orders-face-potential-shifts/" target="_blank" rel="noopener">TrendForce</a> · <a href="https://www.thepublic.kr/news/articleView.html?idxno=332768" target="_blank" rel="noopener">더퍼블릭(국내 증시 마감)</a> · <a href="https://stockanalysis.com/news/china-countermeasures-us-chip-export-bill/" target="_blank" rel="noopener">StockAnalysis(중국 반응·미 장중 주가)</a> · <a href="https://www.vlsi.kr/en/will-trump-sign-chip-export-bill-s6088-en/" target="_blank" rel="noopener">VLSI Korea 서명 시나리오(블로그)</a></div>
+</article>
+<article class="card" id="a1-2">
+  <div class="meta"><span class="kind k-news">언론</span>12/22 · Reuters(Yahoo Finance 게재)</div>
+  <h3>인텔, 중국서 AI 칩 200만 개 구매 약정…HBM 대신 LPDDR5X 쓴 추론 GPU</h3>
+  <ul class="glance"><li>바이트댄스·알리바바·텐센트 등, 160억~220억달러 규모</li><li>개당 8,000~11,000달러, 양산은 2027년 2분기 예정</li><li>확정 주문은 아직 없다는 소식통도 있음</li></ul>
+  <div class="body"><p>로이터는 12/22 소식통 3명을 인용해 인텔이 중국 기업들에서 추론용 GPU &#x27;Crescent Island&#x27; 200만 개 이상의 구매 약정을 받았다고 보도했다. 금액은 160억~220억달러로 추산된다. 엔비디아가 RTX Pro 5500 등 수출 규정에 맞춘 칩까지 중국 출하를 멈추자 대안을 찾은 결과다. 인텔이 부른 값은 개당 8,000~11,000달러로 RTX Pro 5500(약 11,400달러)보다 싸다.</p><p>이 칩은 공급이 빠듯한 HBM 대신 모바일·서버용 저전력 D램인 LPDDR5X를 쓴다. StorageReview에 따르면 카드당 최대 480GB, 대역폭 1.5TB/s, FP8 연산 1.3PFLOPS, 350W다. 최고 속도보다 용량을 늘려 큰 모델을 카드 한 장에 올리는 추론 전용 설계로, 인텔은 약 3천억 파라미터 모델까지 가능하다고 주장한다.</p><p>걸림돌은 S.6088이다. 투자 블로그 AI Stock Wire는 대역폭이 허가 기준 1,400GB/s를 넘고, 중국 물량이 미국 출하의 절반을 넘을 수 없어 200만 개를 팔려면 미국에 400만 개가 먼저 필요하다고 계산했다. 목표 생산량 연 100만 개로는 6년이 걸린다. 약정 규모와 고객 이름은 익명 소식통 발이고, 인텔은 동의하지 않은 고객은 언급하지 않겠다며 법규를 지킨다고만 답했다. 허가 신청 여부는 확인되지 않는다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://finance.yahoo.com/technology/ai/articles/exclusive-intel-wins-major-china-063206159.html" target="_blank" rel="noopener">Reuters(Yahoo Finance 게재)</a> · <a href="https://www.thelec.kr/news/articleView.html?idxno=67262" target="_blank" rel="noopener">디일렉</a> · <a href="https://www.storagereview.com/news/intel-gpu-d-series-480gb-lpddr5x-1-3-pflops-fp8-350w-pcie-card" target="_blank" rel="noopener">StorageReview(칩 사양)</a> · <a href="https://aistockwire.com/blog/intel-intc-crescent-island-china-export-license-50-percent-cap-december-2026" target="_blank" rel="noopener">AI Stock Wire 허가 조건 계산(블로그)</a></div>
+</article>
+<article class="card" id="a1-3">
+  <div class="meta"><span class="kind k-off">1차 자료</span>12/21 · ISSCC 2027 Advance Program</div>
+  <h3>ISSCC 2027 프로그램 12/21판…CIM 세션에 TSMC 2나노·삼성 PIM·IBM 낸드</h3>
+  <ul class="glance"><li>세션 15 &#x27;Compute-in-Memory&#x27; 5편, 세션 25는 CIM 기반 SoC</li><li>TSMC 2나노 디지털 CIM 컴파일러 119TOPS/W(정수)</li><li>삼성 16GB LPDDR5X-PIM 2.4TOPS·614GB/s</li></ul>
+  <div class="body"><p>반도체 회로 학회 ISSCC 2027(2/14~18, 샌프란시스코)의 12/21자 프로그램 초안이 올라왔다. 채택 논문은 11/25 국내 간담회에서 이미 발표됐고, 이번은 일정과 제목을 담은 최신판이다. 2/16 세션 15에서는 TSMC가 2나노 디지털 CIM 컴파일러(필요한 크기의 CIM 블록을 자동 생성하는 도구)를 정수 119TOPS/W, 부동소수점 35TFLOPS/W로 소개한다.</p><p>같은 세션에서 삼성전자는 D램 안에 연산기를 넣은 16GB LPDDR5X-PIM(2.4TOPS, 614GB/s)을, 대만 국립칭화대·TSMC는 22나노 72Mb RRAM CIM을 발표한다. IBM·마이크론은 3D 낸드를 붙인 아날로그 연산 매크로로 1mm²에 가중치 480만 개를 담았다고 적었다. 세션 2에는 중국 HOUMO의 12나노 256TOPS CIM SoC가 있는데, 전압 강하 완화와 CIM 자체 검사·복구(BIST/Repair)를 제목에 내걸었다.</p><p>SemiHub가 11월판으로 정리한 세션 25에는 TSMC의 2나노 RISC-V+디지털 CIM 가속기(30.6TOPS/W)가 있다. 매크로 수치인 119TOPS/W와는 비트 수와 측정 범위가 다를 수 있어 바로 비교할 수 없다. 수치는 모두 제목에 적힌 저자 측 값이고 측정 조건과 정확도는 2월 발표 전까지 알 수 없다. 초안이라 바뀔 수 있고, 11월판과 달라진 점은 확인하지 못했다. 커뮤니티 반응도 찾지 못했다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://submissions.mirasmart.com/ISSCC2027/PDF/ISSCC2027AdvanceProgram.pdf" target="_blank" rel="noopener">ISSCC 2027 Advance Program(PDF, 12/21 초안)</a> · <a href="https://semihub.io/en/blog/isscc-2027-guide.html" target="_blank" rel="noopener">SemiHub ISSCC 2027 가이드(11/27)</a> · <a href="https://www.thelec.net/news/articleView.html?idxno=15909" target="_blank" rel="noopener">디일렉 영문(11/25 채택 논문 발표)</a></div>
+</article>
+<article class="card" id="a1-4">
+  <div class="meta"><span class="kind k-news">언론</span>12/22 · TrendForce(연합뉴스·증권사 인용)</div>
+  <h3>HBM 이익 비중, 올해 삼성 7%·SK 8.4% 추정…범용 D램이 더 벌었다</h3>
+  <ul class="glance"><li>SK하이닉스 HBM 비중 37.3%→8.4%, 금액은 37% 증가</li><li>삼성 범용 D램 이익은 267조원, HBM의 약 10배 추정</li><li>2027년 이후 HBM 비중 반등 전망, 증권사별 편차 큼</li></ul>
+  <div class="body"><p>TrendForce는 12/22 연합뉴스와 증권사 추정을 묶어 올해 HBM이 메모리 업체 영업이익에서 차지하는 비중이 10% 아래로 떨어질 것이라고 전했다. 키움증권은 삼성전자의 올해 영업이익 378조원 가운데 HBM을 26.5조원(7%)으로, 유진투자증권은 SK하이닉스의 HBM 비중을 지난해 37.3%에서 8.4%로 추정했다.</p><p>HBM이 줄어서가 아니다. SK하이닉스의 HBM 이익은 17.6조원에서 24.1조원으로 늘 전망이지만 범용 D램 값이 훨씬 빨리 올랐다. 마이크론에 따르면 HBM3E는 같은 용량의 범용 D램보다 웨이퍼를 약 3배 쓰고, HBM4E는 약 4배, HBM5는 5배를 넘는다. HBM을 늘릴수록 범용 D램이 모자라 값이 오르는 구조로, HBM을 쓰지 않는 엣지 칩도 LPDDR·DDR 조달에서 영향을 받을 수 있다.</p><p>내년에는 SK하이닉스의 HBM 이익이 77.9조원(비중 16.4%)으로 세 배 넘게 늘고, 삼성전자는 2028년 비중이 63%까지 갈 수 있다는 전망도 나왔다. 다만 두 회사는 HBM 이익을 따로 공시하지 않아 모두 증권사 추정치다. 삼성전자의 내년 영업이익 전망도 키움 472조원, 하나증권 616조원으로 144조원이나 벌어져, 범용 메모리 가격이 언제 꺾이는지가 갈림길이다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://www.trendforce.com/news/2026/12/22/news-hbm-profit-share-at-samsung-and-sk-hynix-reportedly-to-fall-below-10-in-2026-will-2027-mark-a-turning-point/" target="_blank" rel="noopener">TrendForce</a> · <a href="https://www.vlsi.kr/en/hbm-profit-share-7-8-factcheck-en/" target="_blank" rel="noopener">VLSI Korea 팩트체크(블로그)</a></div>
+</article>
+</section>
+<section id="f2">
+  <h2>2. 엣지 AI <span class="cnt">4건</span></h2>
+  <div class="flow"><div class="fl">흐름</div><ul><li>양자화의 초점이 &#x27;모델 전체를 몇 비트로&#x27;에서 &#x27;텐서마다 몇 비트씩&#x27;으로 이동, 어제 다룬 하드웨어 맞춤 형식 연구에 이어 오늘은 표준 GGUF 파일로 바로 쓸 수 있는 혼합 비트 모델이 등장</li><li>이날 성과의 상당수는 모델이 아니라 실행 엔진에서 나옴: llama.cpp는 행렬-벡터 곱을 묶어 GPU 호출을 줄였고, 0.7MB TTS는 전용 WASM 엔진을, 폰 챗봇은 OS를 걷어낸 Rust 커널을 직접 제작</li><li>커뮤니티의 확인 지점은 속도보다 품질과 조건: TTS는 발음 오류, 베어메탈 폰은 발열과 안드로이드 대비 속도가 쟁점</li><li>Kimi K3.2 Flash(6번 분야)는 가중치가 &#x27;몇 주 안&#x27; 공개 예정이고 파라미터 수도 밝히지 않아, 로컬 구동·양자화 가능성은 아직 판단할 근거가 없음</li></ul></div>
+  
+<article class="card" id="a2-1">
+  <div class="meta"><span class="kind k-off">1차 자료</span>12/22 · ISTA-DASLab (Hugging Face)</div>
+  <h3>30B 모델을 평균 3비트로 GPU 9.9GB에…텐서마다 비트 수 다르게 배분</h3>
+  <ul class="glance"><li>53GB→9.94GB, 벤치마크 평균 93.93→93.66</li><li>행렬 313개에 14종 양자화 형식을 자동 배분</li><li>FFN down 행렬에 일관되게 더 많은 비트</li></ul>
+  <div class="body"><p>양자화 연구 그룹 ISTA-DASLab이 Meta의 Muse Glimmer 1.5 30B를 평균 2.50~3.24비트로 줄인 GGUF 4종을 22일 아침(KST) 공개했다. 3.00비트판은 GPU에 올라가는 용량이 BF16 원본 53.02GB에서 9.94GB로 줄었다. 자체 측정한 수학·과학·코딩 벤치마크 3종 평균은 93.93에서 93.66으로 원본의 99.7%였고, 2.50비트판(8.30GB)은 95.9%였다.</p><p>모든 층을 같은 비트로 줄이지 않은 점이 핵심이다. RCO라는 탐색법이 전체 용량 한도 안에서 행렬 313개에 1비트대부터 6비트까지 14종 형식을 나눠 주고, GSQ가 2~3비트 값을 학습으로 정한다. 어느 크기에서나 FFN의 down 행렬이 gate·up 행렬보다 많은 비트를 받았고, Key·Value 행렬은 8비트로 고정했다. 결과물은 표준 GGUF라 이 모델을 지원하는 llama.cpp에서 돈다.</p><p>수치는 모두 제작 측 측정이며 다른 양자화본과의 비교표는 없다. 3.24비트판(98.8%)이 3.00비트판보다 낮게 나온 것도 오차 범위라고 적었다. 토큰 임베딩 2.69GB는 시스템 RAM에 따로 필요하고, 긴 문맥에서 KV 캐시가 차지할 메모리는 안내가 없다. 초안 모델을 붙이면 1.6배 빨라진다는 값은 CPU에서 프롬프트 하나로 잰 결과다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF" target="_blank" rel="noopener">ISTA-DASLab 모델 카드</a> · <a href="https://kblip.com/releases/ista-daslab-releases-muse-glimmer-1-5-30b-ggufs-quantized-hImnZZ8" target="_blank" rel="noopener">KBlip 요약</a></div>
+</article>
+<article class="card" id="a2-2">
+  <div class="meta"><span class="kind k-com">커뮤니티</span>12/22 · Hacker News (Show HN)</div>
+  <h3>82M 음성합성 모델을 0.68M으로 증류…브라우저 앱 전체가 0.74MB</h3>
+  <ul class="glance"><li>CPU 스레드 1개로 실시간의 약 1,326배</li><li>4비트 가중치·8비트 연산으로 양자화 학습</li><li>HN 229점·댓글 52개, 발음 오류 지적도</li></ul>
+  <div class="body"><p>개발자 mesmertech가 음성합성 모델 Kokoro-82M의 목소리 하나를 약 0.68M 파라미터로 증류한 &#x27;Heart v4&#x27;를 Show HN에 올렸다. 모델은 578kB(압축 405kB), 엔진과 발음 사전까지 합친 브라우저 앱은 0.74MB다. 제작자 측정으로 데스크톱 i7-14700K 스레드 하나에서 실시간의 약 1,326배 속도로 합성하고, 첫 소리까지 1.3ms가 걸린다.</p><p>큰 모델에서 8.46MB짜리 중간 모델을 거쳐 단계적으로 줄였고, 그 과정에 4비트 가중치·8비트 연산을 전제로 한 양자화 인식 학습(QAT)을 넣었다. 범용 onnxruntime-web 대신 전용 WASM 엔진을 만든 효과도 커서, 시작 시 최대 메모리가 중간 모델의 646MB에서 70.6MB로 줄었다. 자동 평가 자연스러움 점수(UTMOS)는 원본 4.520, v4 4.417이다.</p><p>HN에서 Zekio는 &#x27;machines&#x27;를 &#x27;마하인즈&#x27;처럼 읽는 오류를 지적하면서도 품질 손실은 받아들일 만하다고 했다. AlexErrant는 원본에서는 재현되지 않는다며 글자를 발음으로 바꾸는 단계를 원인으로 추정했다. 영어 전용이고 사람이 직접 듣고 평가한 시험은 없다. 폰 성능은 주로 데스크톱 크롬의 CPU 속도를 낮춰 흉내 낸 값이며, 점수·댓글 수는 HN Showcase 집계다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://mesmer.tools/free-tools/tts-generator" target="_blank" rel="noopener">MesmerTools TTS 데모·기술 설명</a> · <a href="https://huggingface.co/mesmertech/mesm-tts" target="_blank" rel="noopener">mesm-tts 모델 카드(Hugging Face)</a><span class='sep'>|</span><span class='lk'>토론</span> <a href="https://news.ycombinator.com/item?id=51000025" target="_blank" rel="noopener">Hacker News</a></div>
+</article>
+<article class="card" id="a2-3">
+  <div class="meta"><span class="kind k-news">언론</span>12/22 · Wccftech</div>
+  <h3>안드로이드 걷어낸 스냅드래곤 870 폰, Rust 커널로 0.8B LLM 구동</h3>
+  <ul class="glance"><li>10분 평균 26.5tok/s, 순간 최대 약 35tok/s</li><li>같은 엔진이 안드로이드에서는 35.7tok/s</li><li>USB로 RAM에만 적재, 재부팅하면 원상 복구</li></ul>
+  <div class="body"><p>Wccftech는 한 개발자가 스냅드래곤 870을 쓴 POCO F3에서 안드로이드 없이 Qwen3.5-0.8B 챗봇을 돌리는 baremetal.llm을 공개했다고 보도했다. 직접 만든 Rust 커널이 화면 출력과 터치 입력을 처리하고 모델은 CPU로 추론한다. USB로 RAM에만 올리고 저장장치에는 쓰지 않아, 재부팅하면 안드로이드로 돌아간다.</p><p>10분 연속 실행 평균은 26.5tok/s, 순간 최고는 약 35tok/s였다. 같은 추론 엔진이 안드로이드에서는 35.7tok/s로 더 빨랐고, 개발자도 베어메탈이 아직 안드로이드를 앞서지 못한다고 밝혔다. 다만 두 시험은 CPU 클럭이 달랐다. 긴 답변 하나는 발열 보호가 걸려 중간에 멈춰, OS를 없애도 전력·클럭·열 관리는 직접 만들어야 한다는 점이 드러난다.</p><p>지원 기기는 POCO F3 하나뿐이고 부트로더 잠금을 풀어야 하며, 기사도 위험을 감수하고 시도하라고 경고했다. KBlip에 따르면 기기가 없으면 QEMU로 시험해 볼 수 있다. 기사에는 양자화 방식과 사용 코어 수가 나오지 않는다. 속도는 개발자 측정값이며, 이번 조사에서는 GitHub 저장소와 원 출처인 Reddit 글을 직접 확인하지 못했다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://wccftech.com/snapdragon-870-smartphone-standalone-ai-chat-device-qwen35-08b/" target="_blank" rel="noopener">Wccftech</a> · <a href="https://kblip.com/products/rust-bare-metal-kernel-that-runs-qwen3-5-0-8b-chat-on-a-p6k36XP" target="_blank" rel="noopener">KBlip 요약</a></div>
+</article>
+<article class="card" id="a2-4">
+  <div class="meta"><span class="kind k-off">1차 자료</span>12/23 · llama.cpp (GitHub)</div>
+  <h3>llama.cpp, 같은 입력 쓰는 행렬-벡터 곱 묶어 디코드 최대 5.6% 향상</h3>
+  <ul class="glance"><li>토큰당 GPU 커널 호출 385→249회</li><li>RTX 5090서 2.6~5.6%, DGX서 3.3~4.3%</li><li>출력 logit은 기존과 바이트 단위로 동일</li></ul>
+  <div class="body"><p>llama.cpp가 23일 새벽(KST) 배포한 b13633 빌드에 같은 입력 벡터를 쓰는 행렬-벡터 곱을 묶는 CUDA 최적화(PR #34307)가 들어갔다. 작성자 praneshgo의 측정으로 Inkling-2-Mini는 토큰 하나를 만들 때 GPU 커널 호출이 385회에서 249회로 줄었다. 생성 속도는 RTX 5090에서 5.6%, DGX 장비에서 4.3% 올랐고, RTX 5090에서 다른 모델 5종은 2.6~5.2% 올랐다.</p><p>LLM이 토큰을 하나씩 만드는 디코드 단계는 행렬-벡터 곱의 연속이고, Query·Key·Value처럼 같은 입력을 받는 연산이 여럿 있다. 새 방식은 이들을 나란히 재배치해 입력을 8비트로 한 번만 양자화하고, 같은 가중치 형식끼리 한 번에 실행한다. 연산량을 줄이는 대신 호출과 중복 변환을 없앤 것이라 시험한 모델의 출력 logit은 기존과 바이트 단위로 같았다.</p><p>이득은 디코드에 한정된다. 프롬프트 처리 속도는 대체로 같았고 Qwen3.6-35B-A3B는 3.5%, 재측정에서 1.6% 느려졌다. 묶을 연산이 없는 phi-2는 변화가 없었으며, 해당 소스 컴파일 시간은 약 14% 늘었다. 22일 먼저 나온 b13591에는 OpenCL 어텐션 프로그램을 디스크에 저장해 재컴파일을 줄이는 변경도 들어갔지만 성능 수치는 공개되지 않았다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13633" target="_blank" rel="noopener">llama.cpp b13633 릴리스</a> · <a href="https://github.com/ggml-org/llama.cpp/pull/34307" target="_blank" rel="noopener">PR #34307 설명·측정</a> · <a href="https://whatsnew.fyi/product/llama-cpp/releases/b13591" target="_blank" rel="noopener">b13591 릴리스 노트(What&#x27;s New)</a></div>
+</article>
+</section>
+<section id="f3">
+  <h2>3. 펌웨어 · 임베디드 <span class="cnt">3건</span></h2>
+  <div class="flow"><div class="fl">흐름</div><ul><li>하루 사이 나온 펌웨어 보안 소식의 공통점은 입력 길이·반환값 확인 누락, BLE 스택과 공유기 웹 서버에서 같은 유형이 반복</li><li>AI가 소스 없이 펌웨어 바이너리를 분석·수정하는 단계로 진입, OpenWrt 결함도 AI 도움을 받은 신고로 확인</li><li>수정본은 나왔지만 하위 제품에 닿는 길이 문제, 지원이 끝난 OpenWrt 24.10과 NimBLE을 가져다 쓰는 제품이 남은 과제</li></ul></div>
+  
+<article class="card" id="a3-1">
+  <div class="meta"><span class="kind k-off">1차 자료</span>12/22 · oss-security (Apache Mynewt)</div>
+  <h3>BLE 스택 NimBLE·RTOS Mynewt 취약점 16건 공개…페어링 인증 우회 포함</h3>
+  <ul class="glance"><li>NimBLE 10건·Mynewt 6건을 한꺼번에 공개</li><li>passkey 없이도 &#x27;인증된&#x27; 본딩이 만들어지는 결함</li><li>수정판은 NimBLE 1.11.0과 Mynewt 1.16.0</li></ul>
+  <div class="body"><p>Apache Mynewt 프로젝트가 12월 22일(KST) oss-security 메일링 리스트에 취약점 16건을 공개했다. 오픈소스 BLE 스택 NimBLE이 10건, RTOS인 Mynewt가 6건이다. 가장 눈에 띄는 CVE-2026-125417은 기본으로 켜져 있는 구형 LE legacy pairing에서 passkey나 OOB 값을 몰라도 페어링을 끝낼 수 있는 결함이다. 공격자가 아는 키가 &#x27;중간자 공격에서 보호됨&#x27;으로 표시된 채 저장된다.</p><p>이미 신뢰하던 기기의 본딩 정보를 덮어쓰거나, 암호화되지 않은 연결을 앱이 암호화된 것으로 여기게 만들 수도 있다. 페어링 없이 연결 간격을 0으로 바꿔 기기를 멈추게 하는 컨트롤러 결함, Mesh 등록 전 기기의 메모리 손상도 있다. Mynewt 쪽은 기기 관리 프로토콜 mcumgr의 입력 검증 누락, JSON escape 문자를 세지 않아 생기는 stack overflow 등이다. LE Audio 결함은 서영재(0JAE) 씨가 신고했다.</p><p>CVE-2026-125417을 cvefeed는 CVSS 9.8로 표시하지만 프로젝트 자체 등급은 &#x27;Important&#x27;다. EATT, L2CAP CoC, LE Audio처럼 해당 기능을 켜야만 영향을 받는 항목도 많다. NimBLE은 ESP-IDF에도 들어 있고 9월 ESP-IDF 5.2.8이 상위 저장소의 CVE 수정을 가져온 전례가 있으나, 이번 건의 영향 여부와 수정 일정에 대한 Espressif의 공지는 찾지 못했다. 실제 공격 보고도 확인되지 않는다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://www.openwall.com/lists/oss-security/2026/12/22/11" target="_blank" rel="noopener">oss-security CVE-2026-125417</a> · <a href="https://www.openwall.com/lists/oss-security/2026/12/22/" target="_blank" rel="noopener">oss-security 12/22 전체 목록</a> · <a href="https://thecybersecguru.com/news/nimble-vulnerability-hackers-can-bypass-bluetooth-pairing/" target="_blank" rel="noopener">The CyberSec Guru 해설</a></div>
+</article>
+<article class="card" id="a3-2">
+  <div class="meta"><span class="kind k-off">공식</span>12/22 · OpenAI</div>
+  <h3>GPT-6.2 Cyber, 소스 없이 공유기 펌웨어 뚫고 바이너리 직접 패치</h3>
+  <ul class="glance"><li>펌웨어 파일과 목표만 주고 Wi-Fi 경로 취약점 발견</li><li>실행 환경이 없으면 에뮬레이터를 직접 제작</li><li>기기 제조사 대상 바이너리 스캔 비공개 프리뷰</li></ul>
+  <div class="body"><p>OpenAI가 12월 22일 새벽(KST) 보안 전용 모델 GPT-6.2 Cyber를 공개했다. 회사 설명에 따르면 공유기 펌웨어 바이너리와 목표만 받은 모델이 로그인 없이 Wi-Fi로 기기를 장악하는 취약점을 찾았다. 이어 소스 없이 펌웨어를 직접 고쳤고, 실제 기기에서 원래 공격이 막히는 것을 확인했다고 한다. bare-metal 펌웨어도 분석 대상이며, 필요하면 에뮬레이터를 만들어 펌웨어를 돌렸다.</p><p>별도 사례로 네트워크 보안 장비에서 커널과 사용자 영역 취약점 6개를 엮어 원격 root를 얻었고 제조사에 비공개로 알렸다고 밝혔다. The New Stack에 따르면 바이너리 공격 벤치마크 성공률은 93.3%로 이전 모델의 26.7%에서 크게 올랐다. 이 매체는 Netgear가 펌웨어 보안에 활용할 계획이고 Intel도 펌웨어 보안 연구에 관심을 보였다고 전했다. 사용은 일부 선정 고객으로 제한된다.</p><p>수치는 모두 OpenAI 자체 평가이고 제품명, 펌웨어 버전, CVE 번호는 공개되지 않았다. The New Stack과 Windows Forum은 확인된 것이 &#x27;원래 공격이 막혔다&#x27;는 점뿐이며, 수정한 펌웨어가 제품에 쓸 만한지 보는 회귀 시험은 설명이 없다고 지적했다. 읽은 자료에는 서명 검증이나 secure boot가 걸린 기기에서 고친 바이너리를 어떻게 올리는지에 대한 언급도 없다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://openai.com/index/introducing-gpt-6-2-cyber/" target="_blank" rel="noopener">OpenAI - Introducing GPT-6.2 Cyber</a> · <a href="https://thenewstack.io/gpt62-cyber-binary-scanning/" target="_blank" rel="noopener">The New Stack</a> · <a href="https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/" target="_blank" rel="noopener">The Decoder</a><span class='sep'>|</span><span class='lk'>토론</span> <a href="https://windowsforum.com/news/openai-gpt-6-2-cyber-reports-windows-kernel-flaws-and-router-firmware-patch.457979/" target="_blank" rel="noopener">Windows Forum 분석</a></div>
+</article>
+<article class="card" id="a3-3">
+  <div class="meta"><span class="kind k-blog">블로그</span>12/22 · Ostorlab · The Hacker News</div>
+  <h3>[후속] OpenWrt uhttpd root 결함, 2013년 코드가 원인…24.10은 수정판 없음</h3>
+  <ul class="glance"><li>버퍼 열기 실패를 확인하지 않아 heap 손상</li><li>9월 지원 종료된 24.10 이하도 모두 영향</li><li>root 시연은 armsr/armv8 빌드 하나뿐</li></ul>
+  <div class="body"><p>어제 비어 있던 영향 범위와 원인이 분석 글로 채워졌다. 보안 업체 Ostorlab에 따르면 uhttpd의 /ubus list 처리기가 응답 버퍼에 새 테이블을 열 때 실패 여부를 확인하지 않는 것이 원인이다. 같은 객체 경로를 반복해 보내면 64KiB 이하의 요청으로도 응답이 16MiB 한도에 닿는다. 이때 열기 함수가 NULL을 돌려주고, 닫는 코드가 이를 버퍼 위치로 써서 앞쪽 heap을 덮는다.</p><p>문제의 코드는 2013년부터 있었고 uhttpd-mod-ubus를 담은 모든 릴리스가 영향을 받는다. The Hacker News는 24.10이 9월에 지원이 끝나 수정판이 없고, 예정된 마지막 24.10.9에도 알려진 보안 버그가 모두 고쳐지지는 않는다고 전했다. 25.12로 올리는 것이 사실상 유일한 해결책인 셈이다. 신고자는 GitHub 사용자 jro-calif이며 AI의 도움을 받아 제출했다고 권고문에 적혀 있다.</p><p>root 실행은 25.12.6의 armsr/armv8 빌드에서만 시연됐고 해당 빌드의 heap 배치에 의존한다. 다른 빌드에서 확인된 최소 피해는 웹 서버 중단이다. 두 글 모두 실제 공격 사례는 전하지 않았고, 연결된 공개 공격 코드와 CVE 번호도 아직 없다. OpenWrt를 바탕으로 만든 상용 공유기 펌웨어가 얼마나 영향을 받는지는 다루지 않았다. GitHub 권고문 원문은 열리지 않아 두 글을 기준으로 정리했다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://blog.ostorlab.co/openwrt-uhttpd-ubus-list-rce-ghsa-788h-w5m4-j5xv.html" target="_blank" rel="noopener">Ostorlab 분석</a> · <a href="https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html" target="_blank" rel="noopener">The Hacker News</a></div>
+</article>
+</section>
+<section id="f4">
+  <h2>4. AI로 개발하기 <span class="cnt">5건</span></h2>
+  <div class="flow"><div class="fl">흐름</div><ul><li>&#x27;Claude 거부&#x27; 논쟁이 정책 비판에서 실제 작업 중단 사례로 이동: 토크나이저, 자기 사이트 보안 점검, 정수론, 가계도까지 출시 하루 만에 보고</li><li>이탈 논의도 개인 구독 해지에서 &quot;회사에서도 끊을까&quot;로 확대, 대안은 한 곳이 아니라 Codex·Antigravity·Pi·OpenCode로 분산</li><li>skills.sh 악성 스킬은 약 1만 개로 늘었고 Vercel·GitHub이 삭제에 나섬: 설치 수도 보안 등급도 신뢰 기준이 못 된다는 점이 재확인</li><li>커뮤니티 쟁점은 &quot;안전장치의 오탐을 누가 책임지나&quot;와 &quot;코딩은 빨라졌는데 제품은 왜 그대로인가&quot;</li></ul></div>
+  
+<article class="card" id="a4-1">
+  <div class="meta"><span class="kind k-com">커뮤니티</span>12/22 · Hacker News</div>
+  <h3>[후속] Opus 5.6, 토크나이저 작성 중 스스로 중단…거부 사례 HN 상위권 점령</h3>
+  <ul class="glance"><li>교과서 수준 BPE 토크나이저 요청이 분류기에 걸림</li><li>자기 사이트 XSS 점검·정수론·가계도 조사도 중단 보고</li><li>회사 추정 0.1% 미만, 개별 사례에 대한 해명은 못 찾음</li></ul>
+  <div class="body"><p>12/22(KST) HN에 Opus 5.6과의 공유 대화 &#x27;I can&#x27;t give you that tokenizer&#x27;가 올라와 15시경 1,518점, 댓글 465개로 1위였다. 순수 Python으로 BPE 토크나이저(문장을 모델 입력 단위로 쪼개는 도구)를 써 달라고 하자 작성하다가 안전 분류기에 걸려 멈췄고, 모델 스스로 &quot;오탐일 수 있다&quot;고 답했다고 여러 글이 전했다. Anthropic 발표문은 토크나이저를 사전학습 연구 차단 대상에 명시하고, 걸리면 Opus 5.5로 넘긴다고 적었다.</p><p>비슷한 보고가 이어졌다. 한 이용자는 Claude Code로 자기 웹사이트를 점검하다 XSS(악성 스크립트 삽입) 확인 단계가 막히고 Opus 4.8로 바뀐 화면을 올렸고, 이후 신분증·얼굴 확인을 거쳐 방어용 접근 권한 &#x27;Defense Access&#x27;를 받았다고 했다. 수학자 Daniel Litt는 산술기하 질문에서 5.5로 내려갔다고 했고, 가계도 조사가 5시간에 5번 막혔다는 댓글도 있었다. 반면 GitHub Copilot의 Opus로는 보안 점검에 거부가 없었다는 이용자도 있다.</p><p>개발 환경에서는 모델이 도중에 바뀌는 점이 문제다. API 문서에 따르면 대체 모델은 앞 모델의 추론 내용을 읽지 못하고 그 부분은 오류 없이 빠지며, API에서는 대체 기능을 직접 켜야 한다. Anthropic은 발표문에서 &quot;너무 엄격하게 시작해 오탐을 줄이며 좁혀 가겠다&quot;고 했고 영향은 세션의 0.1% 미만(사이버보안·생물학은 각 0.5% 미만)으로 추정했지만, 외부 검증은 없다. 사례도 대부분 이용자 증언이며, 이에 대한 회사 답변은 찾지 못했다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener">Anthropic — Claude Opus 5.6 and Sonnet 5.6</a> · <a href="https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/fallback-models" target="_blank" rel="noopener">Claude Platform Docs — Fallback models</a> · <a href="https://mlq.ai/news/claudes-cyber-safeguards-cut-an-xss-check-from-a-users-own-site-audit/" target="_blank" rel="noopener">MLQ.ai — XSS 점검 중단 사례</a> · <a href="https://mindpattern.ai/s/2026-12-22-opus-5-6-won-t-write-a-textbook-tokenizer" target="_blank" rel="noopener">Mindpattern — 거부 사례 정리</a> · <a href="https://simonwillison.net/2026/Dec/21/claude-5-6/" target="_blank" rel="noopener">Simon Willison — Claude 5.6</a><span class='sep'>|</span><span class='lk'>토론</span> <a href="https://news.ycombinator.com/item?id=50999227" target="_blank" rel="noopener">Hacker News — 토크나이저</a> · <a href="https://news.ycombinator.com/item?id=51002442" target="_blank" rel="noopener">Hacker News — XSS 점검</a> · <a href="https://news.ycombinator.com/item?id=50999499" target="_blank" rel="noopener">Hacker News — 정수론</a> · <a href="https://news.ycombinator.com/item?id=51000903" target="_blank" rel="noopener">Hacker News — 가계도</a></div>
+</article>
+<article class="card" id="a4-2">
+  <div class="meta"><span class="kind k-com">커뮤니티</span>12/22 · Hacker News</div>
+  <h3>&quot;Claude Code에서 어디로 옮겼나&quot; HN 질문 잇따라…대안은 제각각</h3>
+  <ul class="glance"><li>개인 구독 해지에서 회사 사용 중단 논의로 확대</li><li>Codex·Antigravity·Pi·OpenCode·로컬 모델로 분산</li><li>같은 모델도 하네스 따라 비용 두 배 차이라는 연구</li></ul>
+  <div class="body"><p>12/22(KST) HN에 &#x27;Claude Code에서 어디로 옮겼나&#x27;라는 질문이 올라와 집계 사이트 hn.today 기준 1,114점, 댓글 460개를 받았다. 1년간 Max 요금제를 쓴 작성자는 최근 안전장치 변경 뒤 이 모델이 안전한 코드를 쓴다고 믿지 못하겠다고 했다. 12/23 새벽에는 &#x27;회사에서도 Claude를 끊을 것인가&#x27;라는 질문이 올라와 1시간 만에 171점, 댓글 113개가 달렸다.</p><p>답은 한 곳으로 모이지 않았다. GPT-6.3 Astra와 Codex, Gemini와 Antigravity, 여러 모델을 바꿔 끼우는 Pi·OpenCode, DeepSeek나 로컬 모델이 고루 거론됐다. 업무가 자주 막혀 팀 전체를 Codex로 옮겼다는 이용자와 펌웨어 분석 중 분류기와 씨름했고 구독은 갱신하지 않았다는 이용자가 있었다. 여전히 가장 좋은 모델이고 제한은 감수할 만하다, 비판자는 소수라는 반론도 나왔다.</p><p>비용과 데이터 정책도 이유로 꼽혔다. The New Stack이 인용한 연구에서는 같은 Claude Fable 5를 써도 과제당 Claude Code 26.26달러, Pi 12.24달러로 하네스(모델에 파일·명령을 연결하는 실행 도구)에 따라 두 배 차이가 났다. Opus 5.6 API는 따로 자격을 인정받지 않으면 데이터를 30일 보관해야 쓸 수 있다. 다만 댓글로는 이탈 규모를 알 수 없고, 같은 기사에는 코딩 에이전트를 산 기업의 87%가 Claude Code에 돈을 냈다는 자료도 실렸다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://thenewstack.io/claude-code-antigravity-codex-open-source/" target="_blank" rel="noopener">The New Stack — 7 other coding agents</a> · <a href="https://platform.claude.com/docs/en/manage-claude/api-and-data-retention" target="_blank" rel="noopener">Claude Platform Docs — 데이터 보관 요건</a><span class='sep'>|</span><span class='lk'>토론</span> <a href="https://news.ycombinator.com/item?id=51002896" target="_blank" rel="noopener">Hacker News — 어디로 옮겼나</a> · <a href="https://news.ycombinator.com/item?id=51010756" target="_blank" rel="noopener">Hacker News — 회사에서도 끊을까</a> · <a href="https://news.ycombinator.com/item?id=51009951" target="_blank" rel="noopener">Hacker News — Opus 5.6 데이터 보관</a> · <a href="https://hn.today/archive/2026-12-22" target="_blank" rel="noopener">hn.today — 12/22 집계</a></div>
+</article>
+<article class="card" id="a4-3">
+  <div class="meta"><span class="kind k-off">1차 자료</span>12/22 · Snyk · Vercel</div>
+  <h3>[후속] skills.sh 악성 스킬 약 1만 개로 증가…Vercel·GitHub 삭제 나서</h3>
+  <ul class="glance"><li>GitHub &#x27;-kit&#x27; 저장소 448개에서 488개로 늘어</li><li>Vercel, surge.sh 색인 차단·미검사 경고 표시</li><li>&#x27;Safe&#x27; 등급이 붙은 이유는 Snyk도 조사 중</li></ul>
+  <div class="body"><p>전날 약 9,100개로 알려진 skills.sh의 악성 에이전트 스킬이 JFrog의 추가 집계에서 약 1만 개로 늘었다. Snyk과 AICoder가 전한 수치로는 surge.sh 33곳의 3,778개에 GitHub &#x27;-kit&#x27; 저장소 488개의 6,247개를 더한 것이다. 운영사 Vercel은 보안 공지를 내고 surge.sh 출처를 순위와 검색에서 빼고 이후 색인도 막았으며, 검사받지 않은 스킬에는 경고 문구를 붙였다고 밝혔다.</p><p>검사 등급도 도마에 올랐다. JFrog은 악성 스킬 상당수가 skills.sh에서 Snyk의 &#x27;Safe&#x27; 등급을 달고 있었다고 했는데, Snyk은 12/22 글에서 자체 검사 결과와 맞지 않아 원인을 조사 중이라고 했다. 공개 사본으로 확보한 200여 개는 지금 엔진으로 모두 &#x27;심각&#x27; 판정이 나온다는 설명이다. Vercel도 하나 이상의 검사를 통과한 악성 스킬이 있었다며 탐지 방식을 보안 업체들과 손보고 있다고 했다.</p><p>목록에서 지워도 이미 설치된 스킬은 PC에 남는다. Vercel은 이름이 아니라 출처 주소를 JFrog 목록과 대조하고, 윈도·WSL이나 윈도 드라이브를 연결한 리눅스에서 일치하면 감염 가능성이 있다고 보고 격리하라고 안내했다. AICoder는 GitHub이 해당 저장소와 계정을 지웠지만 이름은 순위에 남아 있고 새 저장소가 계속 생긴다고 전했다. 실제 피해자 수는 어느 쪽도 밝히지 않았고, 1억 회라는 설치 수는 조작이 의심된다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh" target="_blank" rel="noopener">Vercel 보안 공지</a> · <a href="https://snyk.io/blog/leaderboardcoup-skills-sh-malicious-agent-skills/" target="_blank" rel="noopener">Snyk — LeaderboardCoup</a> · <a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/" target="_blank" rel="noopener">JFrog — LeaderboardCoup</a> · <a href="https://aicoder.com/news/news-20261222-jfrog-leaderboardcoup-skills-sh-malicious-skills" target="_blank" rel="noopener">AICoder — 12/22 갱신 정리</a><span class='sep'>|</span><span class='lk'>토론</span> <a href="https://news.ycombinator.com/item?id=50992330" target="_blank" rel="noopener">Hacker News</a></div>
+</article>
+<article class="card" id="a4-4">
+  <div class="meta"><span class="kind k-com">커뮤니티</span>12/22 · commontraces</div>
+  <h3>&quot;구독 끊지 말고 작업 기록을 공개하자&quot;…commontraces HN 900점대</h3>
+  <ul class="glance"><li>코딩 에이전트 대화 기록을 CC0로 모아 공개</li><li>Claude Code·Codex·Pi 지원, 익명 게시 가능</li><li>키·회사 코드 유출과 데이터 오염 우려</li></ul>
+  <div class="body"><p>코딩 에이전트의 실제 작업 기록(trace)을 모아 누구나 쓰게 하자는 사이트 commontraces.org가 12/22(KST) HN 상위에 올라 hn.today 집계로 925점, 댓글 266개를 받았다. 이용자가 Claude Code·Codex·Pi 등의 세션을 골라 올리면 저작권을 포기하는 CC0 조건으로 공개된다. 이메일 없이 익명으로도 올릴 수 있고, 업로드 도구가 키와 개인정보를 PC 안에서 먼저 가린다고 한다.</p><p>만든 사람은 Jonathan Li다. 그는 12/20 글에서 Anthropic의 사전학습 연구 차단에 항의해 구독을 끊어도 영향은 작으니, 구독을 유지하며 작업 기록을 공개해 공개 모델 진영의 실사용 데이터 부족을 메우는 편이 현실적이라고 주장했다. HN에서는 위키백과처럼 품질 좋은 공동 데이터셋으로 키우자는 제안이 나온 반면, 본질은 distillation(다른 모델의 출력으로 학습하는 것)이라는 지적도 있었다.</p><p>반복해서 나온 걱정은 유출이다. 로그에 비밀값이 많을 수 있다, 가림 처리를 믿을 수 있느냐는 댓글에 제작자는 GitLeaks 규칙과 자체 모델을 함께 쓰며 &quot;내 테스트에서는 꽤 믿을 만하다&quot;고 답했으나 검증 수치는 없다. 모델 회사가 공개 기록으로 이용자를 추적하거나 데이터를 오염시킬 수 있다는 의문도 나왔다. 확인한 안내 페이지에는 모인 기록 수와 올린 뒤 삭제하는 방법이 나와 있지 않았다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://commontraces.org/" target="_blank" rel="noopener">commontraces</a> · <a href="https://www.jonat.li/writing/share-your-traces" target="_blank" rel="noopener">Jonathan Li — open-source your traces</a><span class='sep'>|</span><span class='lk'>토론</span> <a href="https://news.ycombinator.com/item?id=50996047" target="_blank" rel="noopener">Hacker News</a></div>
+</article>
+<article class="card" id="a4-5">
+  <div class="meta"><span class="kind k-com">커뮤니티</span>12/22 · GeekNews · Hacker News</div>
+  <h3>&quot;AI로 코딩은 빨라졌는데 왜 내가 쓰는 제품은 그대로일까&quot;</h3>
+  <ul class="glance"><li>매일 Claude Code 쓰는 개발자의 질문에 댓글 414개</li><li>내부 도구·버그 수정은 빨라졌다는 경험 다수</li><li>병목은 코드가 아니라 기획·승인·호환성이라는 답</li></ul>
+  <div class="body"><p>HN 질문글 &#x27;So, where is all the improvement?&#x27;가 12/22(KST) 325점, 댓글 414개로 점수보다 댓글이 많은 토론이 됐고 같은 날 GeekNews에도 소개됐다. 작성자는 회사에서 Claude Code를 출시 때부터 매일 써서 버그 수정과 내부 도구에는 큰 변화를 느꼈지만, 자신이 쓰는 앱은 &#x27;AI에게 물어보기&#x27; 버튼이 생긴 정도라고 했다. 그는 &quot;코딩은 병목이 아니었다&quot;고 적었다.</p><p>GeekNews 요약에 따르면 오래된 코드 정비와 사내 자동화처럼 사용자 눈에 안 보이는 곳부터 바뀌고 있다는 답이 많았고, 한 달 걸리던 일을 일주일에 끝냈다는 팀도 있었다. 반면 법무 승인·연동·기존 사용자 적응은 그대로라 출시는 빨라지지 않았고, 보안 대응 담당자는 건당 처리 시간은 줄었지만 전체 업무량은 늘었다고 했다. HN에서는 가장 어려운 것은 어떤 문제를 풀지 이해하는 일이라는 댓글이 나왔다.</p><p>회의적인 쪽은 생산성 지표가 제품 가치로 이어진다는 데이터가 부족하고 활동량과 성과는 다르다고 지적했다. AI로 급히 만든 제품을 사람이 손보려니 매우 깨지기 쉬웠다는 경험담도 있었다. 큰 조직에 1년은 짧아 판단이 이르다는 의견도 많았다. 모두 개인 경험이며, 토론에서 제품 개선 속도를 직접 잰 자료는 확인하지 못했다.</p></div>
+  <div class="links"><span class='lk'>토론</span> <a href="https://news.ycombinator.com/item?id=50993690" target="_blank" rel="noopener">Hacker News</a> · <a href="https://news.hada.io/topic?id=39452" target="_blank" rel="noopener">GeekNews</a></div>
+</article>
+</section>
+<section id="f5">
+  <h2>5. 개발 트렌드 <span class="cnt">5건</span></h2>
+  <div class="flow"><div class="fl">흐름</div><ul><li>배포 자동화 계정이 새 공격 지점: PyMilvus는 PyPI 토큰을 뺏기지 않고도 프로젝트 자신의 릴리스 workflow로 악성 버전이 나감, 12/17 다룬 Redis의 악성 workflow 사고와 닮은꼴</li><li>공격 코드의 표적 목록에 AI 코딩 도구가 포함됨: 클라우드 키와 나란히 Claude·Codex·Gemini·OpenCode 인증 정보를 수집</li><li>오래된 기반 코드의 검증 구멍을 AI 회사가 함께 찾음: Apple TLS 결함 제보자 명단에 OpenAI·Anthropic 연구 조직이 등장, 공개 전 악용이 더 빠르다는 현장 증언도 나옴</li><li>Linux 7.5 merge window 개막: 7.4의 Rust 전환에 이어 Rust 코드용 경합 검사 도구와 하드웨어 증명(attestation) 공통 틀이 먼저 병합</li></ul></div>
+  
+<article class="card" id="a5-1">
+  <div class="meta"><span class="kind k-off">1차 자료</span>12/22 · SafeDep · Socket</div>
+  <h3>PyMilvus 3.0.6에 자격증명 탈취 코드…공식 릴리스 경로로 약 32분 배포</h3>
+  <ul class="glance"><li>import만 해도 실행, 월 다운로드 330만 건 패키지</li><li>클라우드 키와 AI 코딩 도구 인증 정보가 표적</li><li>코드 버그로 전송 전에 중단, 안전한 버전은 3.0.5</li></ul>
+  <div class="body"><p>벡터 데이터베이스 Milvus의 공식 Python SDK인 PyMilvus 3.0.6이 악성 코드가 든 채 12/22 16:24(KST) PyPI에 올라왔다. SafeDep 확인으로는 약 32분 뒤 목록에서 내려갔다. import하는 순간 AWS·Azure·Kubernetes 키, Git 토큰, 환경 변수와 Claude·Codex·Gemini·OpenCode 인증 정보를 모아 외부 서버로 보내도록 짜여 있었다.</p><p>공격자는 자동화 계정 sre-ci-robot으로 master에 163줄을 직접 넣고 기존 GitHub Actions를 돌려 배포했다. 저장소를 신뢰해 토큰 없이 올리는 PyPI Trusted Publishing을 쓰는 프로젝트라 PyPI 비밀번호는 필요 없었다. 다만 파일 목록 형식이 섞여 수집 중 오류로 멈췄고, SafeDep은 이 부분만 따로 실행해 전송 단계에 이르지 못함을 재현했다.</p><p>자동화 계정이 어떻게 넘어갔는지는 밝혀지지 않았다. Socket도 실제 유출 사례는 확인하지 못했다고 했지만, 캐시·미러·컨테이너 이미지에 사본이 남을 수 있다고 경고했다. The Cybersec Guru는 관리자가 악성 버전과 태그를 지웠으나 17:36(KST)까지 파일 직접 주소로는 내려받을 수 있었다고 전했다. 3.0.6만의 다운로드 수는 아직 없다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://safedep.io/blog/pymilvus-pypi-compromise" target="_blank" rel="noopener">SafeDep 분석</a> · <a href="https://socket.dev/blog/pymilvus-compromise" target="_blank" rel="noopener">Socket 분석</a> · <a href="https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html" target="_blank" rel="noopener">The Hacker News(보안 매체)</a> · <a href="https://thecybersecguru.com/news/pymilvus-3-0-6-supply-chain-attack/" target="_blank" rel="noopener">The Cybersec Guru 시간대별 정리</a></div>
+</article>
+<article class="card" id="a5-2">
+  <div class="meta"><span class="kind k-off">공식</span>12/22 · Apple · Supernetworks</div>
+  <h3>Apple TLS 인증서 검증 결함 일괄 수정…&quot;goto fail만큼 치명적&quot; 분석</h3>
+  <ul class="glance"><li>CVE-2026-114015, 중간자가 암호화 통신 가로채기 가능</li><li>iOS·macOS·watchOS 등 16개 업데이트에 같은 수정</li><li>iOS 백업 결함은 표적 공격 악용 정황</li></ul>
+  <div class="body"><p>Apple이 현지 12/21 iOS·macOS 27.3.1 등을 내고 암호 통신 라이브러리 boringssl의 인증서 검증 결함 CVE-2026-114015를 고쳤다. 네트워크 길목을 장악한 공격자가 통신을 가로챌 수 있는 문제다. Macworld 집계로 같은 수정이 업데이트 16개에 들어갔고, macOS 14 같은 구형 버전도 포함됐다.</p><p>보안 업체 Supernetworks의 Alex Radocea는 첫 번째 인증서 해석에 실패해도 반복문이 계속 돌아 잘못된 인증서가 통과된다고 분석했다. 그는 영향이 2014년 &#x27;goto fail&#x27;만큼 치명적이라고 평가했다. 최초 제보자는 Substrate이고 OpenAI Codex Security와 Anthropic 연구자가 뒤이어 제보했다. HN(149점·댓글 83개)에서도 매우 심각해 보인다는 반응이 나왔다.</p><p>이 TLS 결함이 실제로 악용됐다는 발표는 없다. Apple이 표적 공격에 쓰였을 수 있다고 밝힌 것은 별개인 iOS 백업 기능 결함 CVE-2026-145459다. 2018년부터 있던 버그라는 설명은 Radocea의 추정이며, 구글이 관리하는 원본 BoringSSL도 영향을 받는지는 글에 나오지 않는다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://support.apple.com/en-us/150285" target="_blank" rel="noopener">Apple macOS 27.3.1 보안 내용</a> · <a href="https://support.apple.com/en-us/150281" target="_blank" rel="noopener">Apple iOS 27.3.1 보안 내용</a> · <a href="https://www.supernetworks.org/pages/blog/never-a-boring-ssl" target="_blank" rel="noopener">Supernetworks 분석</a> · <a href="https://www.macworld.com/article/3319163/apple-patches-serious-network-flaw-with-slew-of-iphone-mac-software-updates.html" target="_blank" rel="noopener">Macworld</a><span class='sep'>|</span><span class='lk'>토론</span> <a href="https://news.ycombinator.com/item?id=50997263" target="_blank" rel="noopener">Hacker News</a></div>
+</article>
+<article class="card" id="a5-3">
+  <div class="meta"><span class="kind k-news">언론</span>12/22 · Phoronix</div>
+  <h3>Linux 7.5 병합 시작…하드웨어 증명 공통 틀과 Rust 경합 검사 도입</h3>
+  <ul class="glance"><li>TPM·TDX·Caliptra 등을 한 인터페이스로 묶는 준비</li><li>KCSAN이 Rust와 C 사이 데이터 경합까지 검사</li><li>Zen 6은 VMScape 완화 조치 대상에서 제외</li></ul>
+  <div class="body"><p>7.4 출시 직후 Linux 7.5의 merge window(새 기능을 받는 기간)가 열렸다. Phoronix에 따르면 12/22 병합분에는 attestation 서브시스템의 뼈대가 들어갔다. 기기가 자기 펌웨어와 소프트웨어 상태를 서명해 증명하는 기능으로, 제각각이던 드라이버를 drivers/attestation 한곳에 모으려는 작업이다.</p><p>대상은 TPM2, Intel TDX, AMD SEV-SNP, Arm CCA와 칩 내장형 신뢰 기점 Caliptra 등이다. 완성되면 프로그램이 하드웨어 종류를 몰라도 같은 방식으로 증명을 요청할 수 있다. Rust 쪽에는 동시 접근 오류를 찾는 KCSAN 지원이 추가됐다. 커널 Rust 코드는 C와 맞닿는 부분이 많아 컴파일러 규칙만으로는 경합을 다 막지 못하기 때문이다.</p><p>AMD 쪽에서는 Zen 6이 가상머신 탈취형 취약점 VMScape의 영향을 받지 않는다고 표시돼 완화 조치가 빠졌고, 인터럽트 레지스터가 늘어난 차기 CPU 지원도 들어갔다. attestation은 아직 초기 구조이고 KCSAN의 Rust 지원은 x86_64 빌드에 한정된다. 정식판까지 내용이 바뀔 수 있으며, 이 글은 Phoronix 보도를 근거로 했고 원 pull request는 열어 보지 않았다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://www.phoronix.com/news/Linux-7.5-Attestation-Subsystem" target="_blank" rel="noopener">Phoronix attestation</a> · <a href="https://www.phoronix.com/news/Linux-7.5-KCSAN-Rust" target="_blank" rel="noopener">Phoronix KCSAN Rust</a> · <a href="https://www.phoronix.com/news/Linux-7.5-No-Zen-6-VMScape" target="_blank" rel="noopener">Phoronix Zen 6 VMScape</a> · <a href="https://www.phoronix.com/news/Linux-7.5-More-AMD-EILVT" target="_blank" rel="noopener">Phoronix AMD EILVT</a></div>
+</article>
+<article class="card" id="a5-4">
+  <div class="meta"><span class="kind k-news">언론</span>12/22 · 디지털데일리 · 아시아경제</div>
+  <h3>업스테이지 API 콘솔 해킹…고객 약 1% 이메일·결제 기록 유출</h3>
+  <ul class="glance"><li>내부 운영 사이트 로그인 정보로 작업 로그 조회</li><li>카드 끝 네 자리·유효기간 포함, CVC·비밀번호는 제외</li><li>정확한 인원은 비공개, KISA·개인정보위 신고</li></ul>
+  <div class="body"><p>LLM &#x27;Solar&#x27;를 만드는 업스테이지의 API 플랫폼 &#x27;콘솔&#x27;이 해킹돼 이용자 약 1%의 정보가 유출됐다고 12/22 보도됐다. 디지털데일리에 따르면 이메일, 결제 이력, 카드번호 끝 네 자리와 유효기간이 나갔고 일부는 소속과 회원 ID도 포함됐다. 회사는 주민등록번호, 비밀번호, CVC는 유출되지 않았다고 밝혔다.</p><p>공격자는 내부 운영용 웹사이트에 들어가 로그인 정보만으로 이용자 기록이 담긴 작업 로그를 조회한 것으로 전해졌다. 모델이 아니라 운영 도구와 로그가 뚫린 셈이다. 업스테이지는 정부 독자 AI 파운데이션 모델 사업에 남은 세 팀 중 하나이고 상장을 준비 중이라 접근 통제와 로그 관리가 도마에 오를 것이라는 전문가 전망이 기사에 실렸다.</p><p>침입 시점은 보도가 엇갈린다. 디지털데일리는 회사 설명으로 12/11 침입, 12/15 발견·차단이라고 썼고 아시아경제는 12/15 접근이라고 전했다. 회사는 전체 이용자 규모가 드러난다며 피해 인원을 공개하지 않았다. 로그인 정보가 어떻게 새어 나갔는지는 조사 중이며, 유출 항목을 이용한 표적 피싱 우려도 제기됐다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://www.ddaily.co.kr/page/view/2026122210275234062" target="_blank" rel="noopener">디지털데일리</a> · <a href="https://view.asiae.co.kr/article/2026122210371622580" target="_blank" rel="noopener">아시아경제</a></div>
+</article>
+<article class="card" id="a5-5">
+  <div class="meta"><span class="kind k-com">커뮤니티</span>12/22 · oss-security</div>
+  <h3>&quot;CVE 공개 시간이 마이너스가 됐다&quot; 피터 거트만이 전한 현장 증언</h3>
+  <ul class="glance"><li>CVE 발급 며칠 전부터 이미 악용된다는 주장</li><li>&quot;90일 유예는 더 이상 없다&quot;, 정보 보류 무용론</li><li>익명 전언 모음이라 수치는 검증 불가</li></ul>
+  <div class="body"><p>암호학자 Peter Gutmann이 12/22 oss-security 메일링 리스트에 보안 실무자들과 나눈 대화를 익명으로 정리해 올렸다. 핵심은 &quot;CVE 시간이 마이너스가 됐다&quot;는 말이다. 취약점 번호가 발급되기 며칠 전부터 이미 공격에 쓰인다는 뜻으로, 그는 &quot;90일 유예는 더 이상 없다&quot;고 적었다.</p><p>그가 옮긴 이야기로는 공격자가 AI로 기업의 웹 노출 정보를 긁어 돈이 될 표적을 고르고, 보안 업체도 검열 없는 모델을 암시장에서 구해 공격 코드를 먼저 만든다. 그래서 취약점 세부 정보를 숨기거나 상용 AI 모델을 제한하는 것은 효과가 없다는 결론이다. 전날 다룬 Keycloak처럼 패치 다음 날 PoC가 나온 사례와 같은 방향의 주장이다.</p><p>다만 근거는 이름을 가린 전언뿐이다. 보안 제품 가격이 500% 올랐다거나 대응 인력이 하루 3시간쯤 잔다는 대목은 출처와 표본이 없어 업계 통계로 볼 수 없다. 메일링 리스트의 답글은 확인하지 못했으므로 다른 참여자들이 동의하는지도 알 수 없다. 현장 분위기를 보여 주는 글로 읽는 편이 맞다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://openwall.com/lists/oss-security/2026/12/22/1" target="_blank" rel="noopener">oss-security 원문</a></div>
+</article>
+</section>
+<section id="f6">
+  <h2>6. AI 업계 큰 뉴스 <span class="cnt">5건</span></h2>
+  <div class="flow"><div class="fl">흐름</div><ul><li>Anthropic의 연구 차단 이후 &#x27;개방&#x27;을 앞세운 경쟁이 뚜렷해짐: Mistral은 공개 과학 연구팀, Moonshot은 저가 Flash 모델과 가중치 공개 예고로 같은 틈을 공략</li><li>다만 두 회사 모두 약속이 먼저 나온 상태: Mistral의 데이터셋·풀이 기록과 Kimi K3.2 Flash 가중치는 아직 공개 전</li><li>미국 정부는 새 규제보다 기존 법 집행을 택했고, 규제 당국의 시선은 모델 성능에서 유통망(Nvidia의 Hugging Face 인수)으로도 넓어짐</li><li>Anthropic 논란은 데이터 정책으로 이어짐: Opus 5.6 API는 승인받은 조직이 아니면 30일 데이터 보관이 필수라는 공지가 HN 462점, 국제암호학회(IACR) 이사회도 회사명 없이 AI 업체의 포괄적 연구 제한에 반대 성명</li></ul></div>
+  
+<article class="card" id="a6-1">
+  <div class="meta"><span class="kind k-off">공식</span>12/22 · Mistral AI</div>
+  <h3>Mistral, 공개 과학 연구팀 &#x27;Discovery&#x27; 출범…CERN·ASML·삼성과 협력</h3>
+  <ul class="glance"><li>물리·화학·수학용 공개 모델과 데이터셋, 도구 개발</li><li>422B Flash가 IMO 42점 만점, 비용 1달러 미만 주장</li><li>채점은 이름을 밝히지 않은 AI 모델, 외부 재현 없음</li></ul>
+  <div class="body"><p>Mistral은 12월 22일 과학 연구 조직 Mistral Discovery를 공개했다. 과학자 십여 명이 몇 달 전부터 활동해 왔고 CNRS, INRIA, CERN, ASML, 삼성을 협력처로 들었다. CERN과는 입자 충돌 시뮬레이션 데이터로 물리 모델을 만드는 의향서를 맺었고, ASML과는 압력·속도장을 예측하는 transformer를 만들었다. 삼성과 무엇을 하는지는 적지 않았다.</p><p>회사가 내세운 것은 작은 모델의 비용이다. 자체 시험에서 Mistral 5 Flash(422B)는 국제수학올림피아드(IMO) 문제를 42점 만점으로 풀며 1달러를 넘기지 않았고, 같은 점수의 Claude Fable 5는 51달러가 들었다고 한다. 발표문은 &quot;소수의 AI 기업이 어떤 과학자가 무엇을 물어도 되는지 정한다&quot;고 비판했다. Anthropic을 직접 부르지는 않았지만, OfficeChai는 최근의 사전학습 연구 차단을 겨냥한 것으로 해석했다.</p><p>HN(916점·186개)에서는 미국·중국 밖의 대안이라는 환영과, 중국 open-weight 모델보다 경쟁력이 떨어진다는 반론이 맞섰다. &quot;자체 칩 없이 주권 LLM이 가능하냐&quot;는 논쟁도 길었다. 기술 매체 The Terminal은 외부에서 재현된 수치가 하나도 없고, 채점을 맡은 &quot;독립 프런티어 모델&quot;의 이름도 없다고 짚었다. 공개하겠다는 방법론·데이터셋·풀이 기록은 아직 나오지 않았다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://mistral.ai/news/mistral-discovery/" target="_blank" rel="noopener">Mistral AI - Mistral Discovery</a> · <a href="https://theterminal.space/ai/mistral-discovery-research-team-imo-42-of-42-vendor-claims" target="_blank" rel="noopener">The Terminal - 검증된 것과 안 된 것</a> · <a href="https://officechai.com/ai/after-anthropic-bars-ai-research-on-future-models-mistral-launches-mistral-discovery-with-the-ambition-of-bell-labs-and-the-openness-of-cern/" target="_blank" rel="noopener">OfficeChai</a> · <a href="https://iacr.org/policy/ai_statement.html" target="_blank" rel="noopener">IACR 이사회 성명(AI와 공개 암호 연구)</a><span class='sep'>|</span><span class='lk'>토론</span> <a href="https://news.ycombinator.com/item?id=51008586" target="_blank" rel="noopener">Hacker News (916점·186개)</a></div>
+</article>
+<article class="card" id="a6-2">
+  <div class="meta"><span class="kind k-off">공식</span>12/22 · Moonshot AI</div>
+  <h3>Kimi K3.2 Flash 공개…상위 모델과 같은 지수, 출력 단가는 8분의 1</h3>
+  <ul class="glance"><li>100만 토큰당 입력 0.3·출력 1.2달러, 문맥 1M</li><li>Artificial Analysis 지수 43으로 K3.1 Pro와 동점</li><li>가중치는 &quot;몇 주 안에&quot;, 크기·라이선스 미공개</li></ul>
+  <div class="body"><p>중국 Moonshot AI가 저가형 모델 Kimi K3.2 Flash를 내놨다. 글·이미지·영상을 입력받고 가격은 100만 토큰당 입력 0.30달러, 출력 1.20달러로 상위 모델 K3.1 Pro(2달러·10달러)보다 훨씬 싸다. 지금은 Kimi 앱과 Kimi Code에서 쓸 수 있고 API와 가중치는 나중에 열린다. Neurohive에 따르면 Huawei Ascend 950DT와 T-Head M890에서도 품질 손실 없이 돈다는 것이 회사 설명이다.</p><p>외부 평가인 Artificial Analysis 지능 지수는 43으로 K3.1 Pro와 같고 DeepSeek V4.1 Flash(38)보다 높지만, Claude Opus 5.5(55)에는 못 미친다. 싼 단가를 토큰 사용량이 깎아 먹는 점이 변수다. 같은 평가에서 작업당 출력이 27만7천 토큰으로 중앙값(7만9,700)의 3배를 넘었고, Agent Arena에서는 작업 하나에 중앙값 14.2분이 걸려 DeepSeek(6.1분)보다 느렸다.</p><p>HN(304점·76개)에서는 DeepSeek의 2~3배 값인데 성능 차이는 작다는 불만과, 한계를 솔직히 적었다는 평가가 함께 나왔다. 회사는 장황한 답변, 과도한 추론, 지시 범위를 벗어난 파일 탐색을 약점으로 인정했다. 같은 날 &quot;DeepSeek 가격 때문에 Anthropic이 규제를 민다&quot;는 블로그 글도 333점을 얻었는데, 요청당 비용과 로비 동기는 글쓴이의 추정이다. 댓글은 Anthropic의 의도를 의심하는 쪽과 발언을 확대 해석했다는 쪽으로 갈렸다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://www.kimi.ai/blog/kimi-k3-2-flash" target="_blank" rel="noopener">Kimi - K3.2 Flash 발표</a> · <a href="https://neurohive.io/en/news/kimi-k3-2-flash-moonshot-benchmarks-pricing/" target="_blank" rel="noopener">Neurohive - 벤치마크와 외부 평가 비교</a> · <a href="https://mlq.ai/news/moonshots-kimi-k32-flash-matches-k31-pro-on-ai-index-at-lower-price/" target="_blank" rel="noopener">MLQ.ai - Artificial Analysis 수치</a> · <a href="https://mutable.cc/blog/deepseek-is-crushing-anthropic/" target="_blank" rel="noopener">mutable.cc - DeepSeek과 Anthropic 규제론(의견 글)</a><span class='sep'>|</span><span class='lk'>토론</span> <a href="https://news.ycombinator.com/item?id=51000756" target="_blank" rel="noopener">Hacker News, Kimi K3.2 Flash (304점·76개)</a> · <a href="https://news.ycombinator.com/item?id=51000839" target="_blank" rel="noopener">Hacker News, DeepSeek 가격과 규제 (333점·139개)</a></div>
+</article>
+<article class="card" id="a6-3">
+  <div class="meta"><span class="kind k-news">언론</span>12/22 · Reuters·Nextgov</div>
+  <h3>백악관 &quot;AI 피해, 현행법으로도 대응 가능&quot;…개발사 책임 명시</h3>
+  <ul class="glance"><li>18쪽 메모로 연방기관에 기존 법의 적극 집행 요구</li><li>아동 피해·금융 사기·사이버 공격·국가안보 4개 분야</li><li>새 의무나 벌칙, 시한은 없음</li></ul>
+  <div class="body"><p>백악관 AI 태스크포스(Super Intelligence Force)가 12월 22일 모든 연방기관장에게 18쪽짜리 법률 메모를 보냈다. AI 피해를 아동·가정, 사기·금융 범죄, 사이버 공격·기반시설, 국가안보로 나누고 각각에 쓸 수 있는 현행법을 정리했다. Reuters에 따르면 메모는 AI 개발사가 &quot;자사 제품이 일으킨 피해에 책임이 있다&quot;고 적었다.</p><p>규제를 새로 만들기보다 있는 법을 쓰겠다는 방향이다. 다만 기관들에 기존 규정을 고치거나 새 규정을 만들지 검토하라고도 해, Bloomberg Government는 새 규제에 전보다 열린 태도로 읽었다. Reuters는 금융사와 주정부 실업급여 시스템을 노린 AI 관련 공격, 에이전트의 예상 밖 행동이 잇따른 뒤에 나온 메모라고 전했다. 다음 달에는 민주당이 의회 다수당이 된다.</p><p>메모 자체는 새 의무나 벌칙을 만들지 않는다. 스스로 움직이는 AI가 낸 피해를 누가 책임지는지도 결론을 내지 않고, 개발·배포·감시·안전장치가 책임 판단에 고려될 수 있다고만 했다고 Techlicious는 전했다. 확인한 기사들에는 open-weight 모델이나 주(州) 법과의 관계에 대한 언급이 없었고, 업계나 시민단체 반응도 아직 실리지 않았다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://www.nextgov.com/artificial-intelligence/2026/12/white-house-tells-agencies-enforce-existing-laws-ai/417961/" target="_blank" rel="noopener">Nextgov/FCW</a> · <a href="https://finance.yahoo.com/news/white-house-ai-task-force-135857332.html" target="_blank" rel="noopener">Reuters(Yahoo Finance 게재)</a> · <a href="https://www.yahoo.com/news/politics/articles/trump-administration-outlines-plans-police-184638396.html" target="_blank" rel="noopener">Techlicious(Yahoo News 게재)</a> · <a href="https://news.bgov.com/bloomberg-government-news/white-house-urges-agencies-to-enforce-weigh-updating-ai-rules" target="_blank" rel="noopener">Bloomberg Government(일부 유료)</a></div>
+</article>
+<article class="card" id="a6-4">
+  <div class="meta"><span class="kind k-news">언론</span>12/23 · The Inference</div>
+  <h3>Nvidia의 Hugging Face 인수, EU 심사 확정…美 상원의원도 조사 요구</h3>
+  <ul class="glance"><li>인수액 129.3억달러, EU 승인 전에는 마무리 불가</li><li>상원의원 4명, 美 법무부에 반독점 조사 요청</li><li>Hugging Face CEO &quot;조사 압박은 실수&quot; 반박</li></ul>
+  <div class="body"><p>EU 집행위원회가 Nvidia의 Hugging Face 인수(129억3천만달러)를 직접 심사하겠다고 12월 21일(현지) 확인했다. 매출 기준으로는 EU 심사 대상이 아니지만, Nvidia가 독일·아일랜드·이탈리아의 개별 심사를 하나로 묶어 달라고 11월에 요청했고 세 나라가 반대하지 않았다. 정식 신고는 아직이며 승인 전에는 거래를 끝낼 수 없다. 회사의 목표 시점은 2027년 상반기다.</p><p>쟁점은 모델 유통망의 중립성이다. Warren, Schumer 등 민주당 상원의원 4명은 데이터센터용 고급 GPU의 약 90%를 쥔 Nvidia가 자사 칩에 잘 맞는 모델을 먼저 노출하거나 자사 GPU를 기본값으로 만들 수 있다고 주장했다. Hugging Face의 Clément Delangue CEO는 중립성을 증권 신고서에 약속했고 이를 깨면 인수한 자산의 가치가 사라진다며 &quot;실수&quot;라고 맞섰다. Nvidia도 플랫폼 이용에 자사 칩을 요구하지 않겠다고 했다.</p><p>22일에는 Anthropic 연구원 Sholto Douglas가 &quot;나쁜 정책&quot;이라며 Delangue 편을 들었고, 진짜 병목은 TSMC와 메모리 업체라고 주장했다. 반면 시민단체 10곳은 이미 11월에 폭넓은 조사를 요구했다. The Inference는 거래 금지보다 개방성 조건을 붙인 승인을 예상했지만 이는 매체의 전망이다. 미 법무부는 10월부터 질의해 온 것으로 보도됐으나 언급을 거부했다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://theinference.org/article/nvidia-invited-the-eu-to-review-its-12-93-billion-hugging-face-buyout" target="_blank" rel="noopener">The Inference</a> · <a href="https://www.pymnts.com/cpi-posts/nvidias-13-billion-hugging-face-deal-faces-eu-antitrust-review/" target="_blank" rel="noopener">PYMNTS</a> · <a href="https://startupfortune.com/four-senators-ask-doj-to-scrutinize-nvidias-1293-billion-hugging-face-deal/" target="_blank" rel="noopener">Startup Fortune - 상원의원 서한</a> · <a href="https://officechai.com/ai/hugging-face-ceo-clement-delangue-pushes-back-on-elizabeth-warrens-call-to-scrutinize-its-nvidia-acquisition-finds-support-from-anthropics-sholto-douglas/" target="_blank" rel="noopener">OfficeChai - Delangue·Douglas 발언</a></div>
+</article>
+<article class="card" id="a6-5">
+  <div class="meta"><span class="kind k-news">언론</span>12/22 · 한국경제·디일렉</div>
+  <h3>&#x27;모두의 AI&#x27; 일주일…SKT 주간 114만 명, KT는 앱 순위 급락</h3>
+  <ul class="glance"><li>SKT 에이닷올 WAU 114만 명, 전주보다 188% 증가</li><li>KT 이음큐브 WAU 30만5천 명, App Store 90위 밖</li><li>내년 GPU 임차비 1,700억 원은 실적 따라 차등 지원</li></ul>
+  <div class="body"><p>정부의 대국민 AI 서비스 &#x27;모두의 AI&#x27;가 15일 출시 뒤 일주일을 맞았다. 한국경제가 인용한 와이즈앱·리테일 집계(14~20일)에서 SK텔레콤 &#x27;에이닷올&#x27;의 주간 이용자(WAU)는 114만 명이었고, KT &#x27;이음큐브&#x27;는 30만5천 명으로 약 4분의 1이었다. 카카오톡 안에서 쓰는 &#x27;톡톡박사&#x27;는 출시 사흘 만에 누적 가입자 123만5천 명을 모았다.</p><p>관심이 유지되는지는 다른 문제다. 에이닷올의 하루 이용자는 출시일 41만2천 명을 찍고 20만 명대로 내려왔다. 디일렉에 따르면 App Store 순위는 18일에서 21일 사이 10위에서 44위로 떨어졌고, 이음큐브는 9위에서 22일 90위 밖으로 밀렸다. 네이버 데이터랩 검색지수도 세 서비스 모두 15일보다 20일에 크게 낮았다. 정부는 내년 예산 2,500억 원 가운데 GPU 임차비 1,700억 원을 실적에 따라 나눠 줄 계획이다.</p><p>두 기사는 집계 회사와 지표가 달라 직접 비교하기 어렵고, 톡톡박사는 별도 앱이 없어 순위에서 빠지며 활성 이용자 수도 기사에 나오지 않는다. 일주일치 수치라 정착 여부를 판단하기에는 이르다. 디일렉이 옮긴 이용자 후기에는 강제 업데이트로 통화가 불편해졌다는 불만과, 공공업무 기능이 좋다는 호평이 함께 있었다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://www.hankyung.com/article/2026122260791" target="_blank" rel="noopener">한국경제</a> · <a href="https://www.thelec.kr/news/articleView.html?idxno=67211" target="_blank" rel="noopener">디일렉</a></div>
+</article>
+</section>
+</div></body></html>
