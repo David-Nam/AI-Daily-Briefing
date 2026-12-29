@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="briefing:date" content="2026-12-30">
+<meta name="briefing:window" content="12/29(화) 06:00 → 12/30(수) 06:00 KST · 29건">
+<meta name="briefing:highlight" content="리눅스 TCP 원격 결함 ConfusedTCP 공개…6.12·6.6·6.1 커널은 아직 수정판이 없어 임시 차단이 필요">
+<meta name="briefing:highlight" content="Google, Gemini 4 모델 2종의 코드 도난 인정…가중치까지 나갔는지는 밝히지 않음">
+<meta name="briefing:highlight" content="내년 1분기 D램은 3~8% 오르고 낸드는 3~8% 하락 전망…LPDDR은 거래가 줄어도 값은 계속 오름">
+<title>AI Daily Briefing — 2026-12-30</title>
+<style>
+:root{--bg:#f6f6f3;--card:#fff;--fg:#1d1d1f;--body:#33343a;--sub:#6b6b70;--line:#e3e3df;--acc:#2f5bd3;--glance:#eef2fd}
+@media (prefers-color-scheme:dark){:root{--bg:#141416;--card:#1e1e21;--fg:#ececef;--body:#cfd0d6;--sub:#9a9aa1;--line:#333338;--acc:#86a8ff;--glance:#1f2740}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.65 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Segoe UI",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+.wrap{max-width:760px;margin:0 auto;padding:22px 16px 80px}
+header h1{font-size:22px;margin:0 0 4px}
+header .sub{color:var(--sub);font-size:13px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;gap:6px;overflow-x:auto;padding:10px 0;border-bottom:1px solid var(--line);margin-bottom:16px}
+nav a{white-space:nowrap;text-decoration:none;color:var(--fg);font-size:13px;padding:4px 10px;border:1px solid var(--line);border-radius:999px;background:var(--card)}
+nav a span{color:var(--sub)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:14px 0}
+.box h2{font-size:15px;margin:0 0 8px}
+.must ol{margin:0;padding-left:20px}.must li{margin:5px 0;font-weight:600}
+.must a{color:var(--fg);text-decoration:none}.must a:hover{color:var(--acc)}
+.mf{display:inline-block;margin-left:8px;font-weight:400;font-size:12px;color:var(--sub)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+td{padding:6px 4px;border-top:1px solid var(--line);vertical-align:top}
+td a{color:var(--fg);text-decoration:none;font-weight:600;white-space:nowrap}
+td.n{text-align:right;color:var(--sub)}
+section h2{font-size:19px;margin:36px 0 10px;scroll-margin-top:56px}
+.cnt{font-size:13px;color:var(--sub);font-weight:400}
+.flow{border-left:3px solid var(--acc);padding:4px 0 4px 12px;margin-bottom:16px}
+.fl{font-size:12px;font-weight:700;color:var(--acc);letter-spacing:.05em}
+.flow ul{margin:4px 0 0;padding-left:18px}.flow li{margin:2px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0;scroll-margin-top:56px}
+.meta{font-size:12px;color:var(--sub)}
+.kind{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:5px;margin-right:6px}
+.k-news{background:#fff1d6;color:#8a5a00}.k-off{background:#dff3e4;color:#1d6b35}.k-com{background:#e0eefc;color:#1c5a99}.k-blog{background:#ece4fb;color:#5b3a9c}
+@media (prefers-color-scheme:dark){.k-news{background:#3a2e14;color:#f2c46b}.k-off{background:#173322;color:#7fd39a}.k-com{background:#16304a;color:#8cc2ff}.k-blog{background:#2c2242;color:#c3a8f5}}
+.card h3{font-size:17px;line-height:1.45;margin:6px 0 10px}
+.glance{background:var(--glance);border-radius:8px;margin:0 0 12px;padding:9px 12px 9px 28px;font-weight:600;font-size:14.5px}
+.glance li{margin:2px 0}
+.body p{margin:0 0 10px;color:var(--body);font-size:14.5px;line-height:1.75}
+.links{font-size:13px;color:var(--sub);margin-top:4px;padding-top:8px;border-top:1px dashed var(--line)}
+.links a{color:var(--acc)}.lk{font-weight:700;margin-right:2px}.sep{margin:0 8px;color:var(--line)}
+.legend{font-size:12px;color:var(--sub);margin-top:6px}.legend .kind{margin:0 3px 0 8px}
+.none{color:var(--sub)}
+</style></head><body><div class="wrap">
+<header><h1>AI Daily Briefing — 2026-12-30 (수)</h1>
+<div class="sub">기간 12/29(화) 06:00 → 12/30(수) 06:00 KST · 29건</div>
+<div class="legend">출처 구성<span class='kind k-news'>언론</span>9<span class='kind k-off'>공식</span>3<span class='kind k-off'>1차 자료</span>8<span class='kind k-com'>커뮤니티</span>4<span class='kind k-blog'>블로그</span>5</div>
+<div class='sub'>기간 안에 새로 읽을 수 있는 CIM/PIM 글은 찾지 못함(arXiv의 SRAM CIM 새 논문 ResiSpec-CIM은 조회 한도로 열지 못해 다음 편으로) · 1-3·1-5·4-3·4-4·5-3은 첫 공개가 기간 전이고 보도·분석·토론이 기간 안 · 40C3 발표 4건(3-1·3-2·3-4·3-5)은 영상이 아니라 초록·보고서·프로젝트 페이지로 확인 · Reddit·Lobsters·커널 메일링 리스트·Golem·heise는 읽지 못함 · ONNX Runtime·LiteRT·ExecuTorch·Zephyr·ESP-IDF 릴리스 페이지는 최신본을 열지 못해 새 버전 여부를 확인하지 못함 · HN 점수와 댓글은 읽은 시점 기준</div></header>
+<nav><a href="#f1">1. AI 반도체 · CIM/PIM <span>5</span></a><a href="#f2">2. 엣지 AI <span>5</span></a><a href="#f3">3. 펌웨어 · 임베디드 <span>5</span></a><a href="#f4">4. AI로 개발하기 <span>5</span></a><a href="#f5">5. 개발 트렌드 <span>5</span></a><a href="#f6">6. AI 업계 큰 뉴스 <span>4</span></a></nav>
+<div class="box must"><h2>오늘 꼭 볼 것</h2><ol><li><a href="#a5-1">리눅스 TCP 원격 결함 ConfusedTCP 공개…6.12·6.6·6.1 커널은 아직 수정판이 없어 임시 차단이 필요</a><span class="mf">개발 트렌드</span></li><li><a href="#a6-1">Google, Gemini 4 모델 2종의 코드 도난 인정…가중치까지 나갔는지는 밝히지 않음</a><span class="mf">AI 업계 큰 뉴스</span></li><li><a href="#a1-1">내년 1분기 D램은 3~8% 오르고 낸드는 3~8% 하락 전망…LPDDR은 거래가 줄어도 값은 계속 오름</a><span class="mf">AI 반도체 · CIM/PIM</span></li></ol></div>
+<div class="box"><h2>분야별 한 줄</h2><table><tr><td><a href="#f1">1. AI 반도체 · CIM/PIM</a></td><td>메모리 값이 한 방향으로 오르던 흐름이 갈라짐, D램은 상승 폭이 줄고 낸드는 하락 전망, 원인으로 미국의 원격 접속·첨단 칩 수출통제가 중국 서버 투자를 줄인 점이 꼽힘</td><td class="n">5</td></tr><tr><td><a href="#f2">2. 엣지 AI</a></td><td>어제 회사 발표로 전한 새 양자화판이 하루 만에 외부 실측을 받음, 크기 대비 품질은 쓸 만하지만 &#x27;생각이 짧아진다&#x27;는 주장은 짧은 과제에서 재현되지 않음</td><td class="n">5</td></tr><tr><td><a href="#f3">3. 펌웨어 · 임베디드</a></td><td>40C3 셋째 날의 공통 질문은 &#x27;기기 안의 펌웨어를 누가 바꾸고 누가 확인하나&#x27;, 전력 설비와 전기차 배터리, CPU 마이크로코드까지 같은 문제로 연결</td><td class="n">5</td></tr><tr><td><a href="#f4">4. AI로 개발하기</a></td><td>에이전트에게 무엇을 믿고 맡길지 따지는 하루: Claude Desktop의 숨은 검사, Mistral 클라우드 작업 공간 침입, OpenCode의 권한 분리가 모두 &#x27;도구가 어디까지 닿는가&#x27;의 문제</td><td class="n">5</td></tr><tr><td><a href="#f5">5. 개발 트렌드</a></td><td>오래된 기반 코드에서 큰 결함이 연달아 나옴: 14년 된 리눅스 TCP 원격 결함과 26년 묵은 glibc 결함의 공격 방법이 같은 날 공개됨</td><td class="n">5</td></tr><tr><td><a href="#f6">6. AI 업계 큰 뉴스</a></td><td>공개냐 비공개냐를 넘어 &#x27;지킬 수 있느냐&#x27;가 쟁점으로: Hinton이 가중치 공개 금지를 주장한 지 이틀 뒤, 닫아 둔 Gemini 4의 코드가 도난당한 사실이 드러남</td><td class="n">4</td></tr></table></div>
+
+<section id="f1">
+  <h2>1. AI 반도체 · CIM/PIM <span class="cnt">5건</span></h2>
+  <div class="flow"><div class="fl">흐름</div><ul><li>메모리 값이 한 방향으로 오르던 흐름이 갈라짐, D램은 상승 폭이 줄고 낸드는 하락 전망, 원인으로 미국의 원격 접속·첨단 칩 수출통제가 중국 서버 투자를 줄인 점이 꼽힘</li><li>AI 칩 경쟁의 초점이 연산 성능에서 메모리를 어디에 두고 얼마나 싸게 쓰느냐로 이동, LPDDR로 HBM을 대신하는 하이퍼엑셀과 D램을 연산 칩 위에 올리려는 sHBM이 같은 날 화제</li><li>삼성·SK하이닉스 중국 공장의 2027년 장비 반입 허가는 12/29 낮 보도까지 갱신 소식 없음(만료 12/31, 지난해는 만료 하루 전 승인), 칩 수출통제법에 대한 중국의 구체적 반격 조치도 아직 보이지 않음</li><li>IEDM 세션 24(LLM용 CIM) 해설은 이번에도 찾지 못함, CIM 쪽은 기간 전(12/23) arXiv에 올라온 LoopSlice-CIM이 눈에 띔: 같은 블록을 여러 번 도는 LLM(Huginn-3.5B, 32회)에서 달라진 부분 위주로 계산해 요청 지연을 35.7% 줄였다는 저자 주장, 초록만 확인</li></ul></div>
+  
+<article class="card" id="a1-1">
+  <div class="meta"><span class="kind k-off">1차 자료</span>12/29 · TrendForce</div>
+  <h3>내년 1분기 D램 3~8% 오르고 낸드는 3~8% 하락 전망</h3>
+  <ul class="glance"><li>11월 전망(D램 5~10% 상승)보다 상승 폭 축소</li><li>낸드는 기업용 SSD만 보합, 나머지는 모두 하락</li><li>LPDDR은 거래량이 줄어도 값은 계속 오를 전망</li></ul>
+  <div class="body"><p>시장조사업체 TrendForce가 12/29 내년 1분기 메모리 계약가격 전망을 내놨다. 범용 D램은 전 분기보다 3~8% 오르고, 낸드는 3~8% 내린다는 내용이다. 11월에는 D램 5~10% 상승, 낸드 보합 또는 최대 5% 하락을 예상했으니 둘 다 낮아졌다. 낸드에서는 기업용 SSD만 보합이고 낸드 웨이퍼 값이 가장 크게 떨어질 것으로 봤다.</p><p>배경은 중국 수요 감소다. TrendForce는 미국이 원격 접속과 첨단 공정 웨이퍼 생산을 규제한 뒤 아시아 서버 구매가 크게 약해졌고, 남은 물량은 북미 클라우드 업체가 흡수하고 있다고 설명했다. 모바일용 LPDDR4X·LPDDR5X는 스마트폰 업체가 생산 목표를 줄여 거래량은 감소하지만 값은 계속 오를 것으로 봤다. LPDDR을 쓰는 엣지 기기와 AI 칩의 원가 부담은 당장 풀리지 않는다는 뜻이다.</p><p>제조비도 오름세다. 대만 언론은 TSMC가 내년 1분기부터 첨단 공정 값을 5~10% 올릴 계획이라고 보도했고, TSMC는 답하지 않았다. 메모리 전망은 한 회사의 추정이며, 지난달 수치가 한 달 만에 바뀐 만큼 실제 계약가격은 분기 협상 결과를 봐야 한다. TrendForce는 내년 낸드가 공급 과잉이 될 것으로 예상했다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://www.trendforce.com/presscenter/news/20261229-13376.html" target="_blank" rel="noopener">TrendForce 발표</a> · <a href="https://www.itdaily.kr/news/articleView.html?idxno=243196" target="_blank" rel="noopener">아이티데일리(11/25 이전 전망)</a> · <a href="https://www.trendforce.com/news/2026/12/29/news-tsmc-reportedly-eyes-5-10-advanced-node-price-hikes-in-1q27-what-to-watch-at-january-earnings-call" target="_blank" rel="noopener">TrendForce News(TSMC 가격)</a></div>
+</article>
+<article class="card" id="a1-2">
+  <div class="meta"><span class="kind k-news">언론</span>12/30 · Reuters(BNN Bloomberg 게재)</div>
+  <h3>구글 TPU 내년 생산량, 엔비디아와 비슷해진다는 보도</h3>
+  <ul class="glance"><li>Meta는 Crux AI가 확보한 2027년 TPU 용량 대부분 임차</li><li>AI로 만든 소프트웨어가 CUDA 의존을 낮춘다는 평가</li><li>엔비디아는 다음 회계연도 매출 75% 증가 예상</li></ul>
+  <div class="body"><p>Reuters가 12/30 새벽(한국 시간) 엔비디아의 AI 칩 지배력이 느슨해지고 있다고 보도했다. 구글은 내년 TSMC 등에 맡기는 자사 칩 생산량이 엔비디아와 거의 비슷해질 것으로 본다고 소식통 두 명이 말했다. Meta는 구글과 블랙스톤이 투자한 합작사 Crux AI가 가진 2027년 TPU 용량의 대부분을 빌리기로 했다고 다른 소식통이 전했다.</p><p>구매자의 태도도 달라졌다. 1년 전에는 물량을 못 받을까 봐 대안 이야기를 꺼리던 고객들이 이제 AMD와 구글 칩을 함께 검토한다는 것이다. 전문가 세 명은 AI로 만든 소프트웨어 덕에 엔비디아 전용 개발 환경인 CUDA에서 벗어나기 쉬워졌다고 했다. 다른 구조의 칩을 만드는 회사에는 가장 큰 진입 장벽이 낮아지고 있다는 신호다.</p><p>다만 핵심 내용은 익명 소식통의 말이다. 구글과 Crux AI는 언급을 거절했고 엔비디아와 Meta는 답하지 않았다. 일부 유통사에서 주문 취소가 늘었다는 증언도 업계 임원 한 명에게서 나왔다. 엔비디아는 수요가 여전히 공급보다 많다며 다음 회계연도 매출이 75% 늘 것으로 예상하고, Reuters도 당장의 실적 영향은 제한적일 수 있다고 적었다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/29/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/" target="_blank" rel="noopener">Reuters(BNN Bloomberg)</a> · <a href="https://finance.yahoo.com/technology/ai/articles/nvidias-grip-ai-market-loosens-170325560.html" target="_blank" rel="noopener">Reuters(Yahoo Finance)</a></div>
+</article>
+<article class="card" id="a1-3">
+  <div class="meta"><span class="kind k-blog">블로그</span>12/29 · VLSI Korea</div>
+  <h3>SK하이닉스, GPU 위에 D램 쌓는 &#x27;sHBM&#x27; 2027년 시제품 보도</h3>
+  <ul class="glance"><li>삼성 zHBM·마이크론 vHBM과 같은 방향</li><li>I/O 7만 개는 SK 사양이 아닌 미국 DensityAI의 목표치</li><li>가장 큰 숙제는 열, 상용화는 2030년 전후 예상</li></ul>
+  <div class="body"><p>한국경제는 12/28 SK하이닉스가 연산 칩 위에 D램을 바로 쌓는 &#x27;sHBM&#x27;의 시제품을 내년에 내놓을 계획이라고 보도했다. 청주 P&amp;T6 패키징 공장에 검증 장비를 들이고 있다는 내용이다. 지금의 HBM은 GPU 옆에 놓인다. 위로 올리면 데이터가 오가는 거리가 짧아져 전력이 줄고 연결 통로도 늘릴 수 있다.</p><p>반도체 블로그 VLSI Korea가 12/29 이 보도를 하나씩 따졌다. 화제가 된 데이터 통로(I/O) 7만 개는 HBM4 한 개(2,048개)의 34배지만, SK하이닉스 사양이 아니라 협력을 요청한 미국 스타트업 DensityAI의 목표치다. 통로 수가 곧 대역폭은 아니라고도 짚었다. 메모리를 연산 가까이 두려는 점에서 CIM/PIM과 고민이 같지만, 메모리 안에서 계산하는 방식은 아니다.</p><p>SK하이닉스의 공식 발표는 없다. 적층 단수, 용량, 대역폭, 고객사도 나오지 않았다. 아래쪽 프로세서의 열이 D램을 지나 빠져나가야 할 수 있고, 붙인 뒤 불량이 나오면 결합품 전체를 버려야 하는 비용 문제도 있다. 블로그는 시제품이 온도·대역폭·전력 수치와 함께 나오는지를 판단 기준으로 꼽았다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://www.vlsi.kr/ko/sk-hynix-shbm-3d-dram-gpu-stack-ko/" target="_blank" rel="noopener">VLSI Korea</a> · <a href="https://www.hankyung.com/article/2026122865581" target="_blank" rel="noopener">한국경제(12/28 최초 보도)</a> · <a href="https://www.tradingkey.com/analysis/stocks/us-stocks/262363588-sk-hynix-shbm-3d-stacked-dram-2027-sample-memory-tradingkey" target="_blank" rel="noopener">TradingKey(발열 과제)</a></div>
+</article>
+<article class="card" id="a1-4">
+  <div class="meta"><span class="kind k-news">언론</span>12/29 · 유니콘팩토리</div>
+  <h3>하이퍼엑셀, HBM 없는 LLM 추론칩 내년 3분기 본격 양산</h3>
+  <ul class="glance"><li>삼성 4나노, 500㎟ 넘는 대형 칩에 LPDDR5X 사용</li><li>태국 물류센터에서 CCTV 50개 채널로 첫 해외 실증</li><li>10월에 밝힌 &#x27;내년 상반기 말&#x27;보다 늦은 일정</li></ul>
+  <div class="body"><p>국내 팹리스 하이퍼엑셀이 LLM 추론 전용 칩 &#x27;버사(Bertha) 500&#x27;(일부 매체는 &#x27;베르다500&#x27;으로 표기)을 내년 3분기부터 삼성전자 4나노 공정으로 본격 양산하겠다고 12/29 밝혔다. 값비싼 HBM 대신 LPDDR5X를 쓰는 것이 특징이다. 9월부터 세미파이브와 양산 절차에 들어갔고, 세미파이브가 설계·검증부터 패키징, 테스트, 공급까지 맡는다. 1월 CES 2027에도 참가한다.</p><p>첫 해외 실증도 공개했다. 태국 물류센터에 버사 500 서버를 두고 피아스페이스의 영상 분석 AI로 CCTV 50개 채널을 실시간 분석해 화재, 연기, 낙상, 침입을 알린다. 이데일리는 운영 중 시설 밖에서 난 불을 잡아낸 사례가 있었다고 전했다. 영상을 밖으로 보내지 않고 현장 서버에서 처리하는 방식이다.</p><p>일정과 가격은 앞선 보도와 비교해 볼 만하다. 회사는 10월 시사저널e에 내년 상반기 말 양산을 목표로 들며 밀릴 수 있다고 했다. 디일렉은 12/11 LPDDR 값 급등으로 카드 가격을 약 5,000달러에서 최대 7,500달러로 고쳤다고 보도했다. 이번 발표를 다룬 기사들에는 토큰 처리 속도와 전력 실측값, 확정 주문량이 없다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://www.unicornfactory.co.kr/article/2026122911284636884" target="_blank" rel="noopener">유니콘팩토리</a> · <a href="https://edaily.co.kr/News/Read?mediaCodeNo=257&amp;newsId=02761766645683440" target="_blank" rel="noopener">이데일리(태국 실증)</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218954" target="_blank" rel="noopener">AI타임스</a> · <a href="https://www.sisajournal-e.com/news/articleView.html?idxno=424497" target="_blank" rel="noopener">시사저널e(10/22 이전 일정)</a> · <a href="https://www.thelec.kr/news/articleView.html?idxno=66699" target="_blank" rel="noopener">디일렉(12/11 가격 인상)</a></div>
+</article>
+<article class="card" id="a1-5">
+  <div class="meta"><span class="kind k-news">언론</span>12/29 · Analytics India Magazine</div>
+  <h3>Cerebras 투자자 소송, 웨이퍼 크기 AI 칩의 &#x27;수명&#x27;이 쟁점</h3>
+  <ul class="glance"><li>장비 수명을 1.5~3년에서 3~5년으로 늘려 상장한 점이 쟁점</li><li>쉬는 동안에도 정격 전력의 80%를 쓴다는 4월 측정 연구</li><li>회사는 철수한 칩이 0.5% 미만이라고 11월에 반박</li></ul>
+  <div class="body"><p>웨이퍼 한 장을 통째로 칩 하나로 쓰는 Cerebras가 투자자에게 소송을 당했다. 12/22 미국 캘리포니아 북부 연방법원에 접수됐고 12/28~29 보도가 이어졌다. 원고는 칩이 상장 서류에 적힌 것보다 빨리 닳는데도 이를 제대로 알리지 않아 이익이 부풀려졌다고 주장한다. 상장 초안에서 1.5~3년이던 장비 수명은 최종본에서 3~5년으로 늘었다.</p><p>기술 쟁점은 &#x27;더미 연산&#x27;이다. 웨이퍼가 갈라지지 않도록 일이 없을 때도 연산을 계속 돌려 전력이 최고치 가까이 유지되고, 그래서 더 빨리 닳는다는 것이 원고 주장이다. 하버드대와 Meta의 4월 연구는 Cerebras 시스템이 쉴 때도 정격 전력의 80%를 쓴다고 쟀다. GPU는 약 20%였지만 시스템 전체와 칩 단독을 비교한 값이고, 수명은 재지 않았다.</p><p>아직 법원에서 입증된 것은 없다. 수명 1.5~2.5년이라는 추정은 주가가 내리면 이익을 보는 공매도 업체 Culper가 10월에 낸 것이다. 회사는 소송에 답하지 않았다. 11월에는 2024년 출시 뒤 철수한 칩이 0.5% 미만이고 수명 변경은 클라우드용 장비가 늘어서라고 설명했지만, 전체 설치 대수는 밝히지 않아 검증할 수 없다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://analyticsindiamag.com/ai-news/cerebras-sued-over-alleged-misrepresentation-of-ai-chip-durability-ipo-under-scrutiny" target="_blank" rel="noopener">Analytics India Magazine</a> · <a href="https://theoutpost.ai/news-story/investor-sues-cerebras-saying-its-giant-ai-chip-wears-out-faster-than-the-ipo-let-on-38422/" target="_blank" rel="noopener">The Outpost(전력 연구·반론)</a> · <a href="https://aistockwire.com/blog/cerebras-cbrs-lawsuit-ai-chips-wear-out-useful-life-ipo-december-2026" target="_blank" rel="noopener">AI Stock Wire(공시 비교·회사 해명)</a></div>
+</article>
+</section>
+<section id="f2">
+  <h2>2. 엣지 AI <span class="cnt">5건</span></h2>
+  <div class="flow"><div class="fl">흐름</div><ul><li>어제 회사 발표로 전한 새 양자화판이 하루 만에 외부 실측을 받음, 크기 대비 품질은 쓸 만하지만 &#x27;생각이 짧아진다&#x27;는 주장은 짧은 과제에서 재현되지 않음</li><li>큰 MoE를 작은 GPU에서 돌리는 속도는 &#x27;필요한 expert가 이미 GPU에 있는 비율&#x27;이 좌우, 16GB와 24GB 사이에 2.6배 차이가 난 실측과 expert 캐시로 2.6배 빨라졌다는 개인 프로젝트가 같은 날 등장</li><li>작게 줄이는 것만큼 &#x27;제대로 계산하는가&#x27;도 화제, llama.cpp는 1.58bit 모델 BitNet 2B4T를 틀린 활성화 함수로 돌리던 문제를 바로잡음</li><li>CES 2027(1/6~9)을 앞두고 Counterpoint는 웨어러블의 관건을 AI 기능 수보다 배터리·메모리 값·개발 도구로 꼽음, Kimi K3.2 Flash 가중치는 아직 미공개</li></ul></div>
+  
+<article class="card" id="a2-1">
+  <div class="meta"><span class="kind k-blog">블로그</span>12/29 · Sulat AI &amp; Tech News</div>
+  <h3>[후속] Unsloth 새 양자화판 외부 실측…&quot;생각 짧아진다&quot;는 재현 안 돼</h3>
+  <ul class="glance"><li>21개 파일 중 11개만 바뀜, 받기 전 확인 필요</li><li>2bit판 생각 길이, 경쟁 양자화판의 약 1.6배</li><li>코딩 73문제는 신·구판 차이 거의 없음</li></ul>
+  <div class="body"><p>기술 블로그 Sulat이 29일 밤(한국 시간) Unsloth의 Dynamic v3.5로 만든 Qwen4-35B-A3B 파일을 직접 잰 결과를 냈다. 어제 전한 수치는 모두 회사 측정이었다. 파일을 바이트 단위로 비교하니 21개 중 11개만 바뀌었다. 16GB GPU용으로 권하는 IQ2_S는 예전 그대로여서 다시 받을 필요가 없다.</p><p>원본과 출력이 얼마나 달라지는지 보면 새 2bit판(IQ2_XS, 13.0GB)은 터미널 작업에서 0.562에서 0.433으로 나아졌지만, 코드와 글에서는 0.131에서 0.165로 나빠졌다. 3bit판은 신·구가 비슷했다. Aider 코딩 73문제를 두 번 안에 푼 수는 새 2bit판 43개, 이전 판 42개, 8bit판 48개였다.</p><p>회사는 다른 양자화판보다 생각이 10~20% 짧다고 했지만, 새 2bit판의 생각 토큰 중앙값은 9,554개로 GSQ-RCO IQ2_S(6,041개)의 약 1.6배였다. 필자는 회사 시험이 수십만 토큰짜리 긴 에이전트 작업이고 자신의 시험은 짧아서 생긴 차이일 수 있다고 봤다. 작은 파일끼리는 차이가 좁아 순위를 매길 수 없고, 4bit판의 신·구 비교는 하지 않았다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://news.sulat.com/2026/12/30/unsloth-dynamic-qwen4/" target="_blank" rel="noopener">Sulat 실측</a> · <a href="https://unsloth.ai/docs/basics/dynamic-3.0-ggufs/unsloth-dynamic-3.5-ggufs" target="_blank" rel="noopener">Unsloth Dynamic 3.5 문서</a><span class='sep'>|</span><span class='lk'>토론</span> <a href="https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/discussions/105" target="_blank" rel="noopener">Hugging Face 토론 #105</a></div>
+</article>
+<article class="card" id="a2-2">
+  <div class="meta"><span class="kind k-off">1차 자료</span>12/29 · llama.cpp (GitHub)</div>
+  <h3>llama.cpp, 1.58bit 모델 BitNet 2B4T 제대로 지원…틀린 계산 바로잡아</h3>
+  <ul class="glance"><li>활성화 함수가 달라 품질이 크게 무너지던 문제</li><li>픽셀 9 프로 XL서 perplexity 101.8→16.9</li><li>기존 파일은 실행 옵션 하나로 교정 가능</li></ul>
+  <div class="body"><p>llama.cpp가 29일 빌드 b13795에서 Microsoft의 BitNet b1.58 2B4T를 정식 지원했다(PR #36177). 가중치를 -1, 0, 1 세 값으로만 두는 1.58bit 모델이다. 그동안은 이 모델이 쓰는 &#x27;제곱 ReLU&#x27; 대신 다른 BitNet 계열용 SiLU로 계산했다. 이제 파일에 적힌 활성화 함수를 읽고, 적혀 있지 않으면 예전처럼 SiLU를 쓴다.</p><p>작성자가 픽셀 9 프로 XL에서 기존 TQ2_0 파일로 재니 perplexity(다음 단어를 얼마나 못 맞히는지, 낮을수록 좋음)가 101.8에서 16.9로 내려갔다. PC에서는 bf16 15.36, TQ2_0 15.35로 압축 손실도 거의 없었다. 변환기가 가중치 배율을 거꾸로 적용하던 문제도 고쳤다. 기존 파일은 --override-kv bitnet.hidden_activation=str:relu2 옵션이면 다시 변환하지 않아도 된다.</p><p>같은 날 b13799에는 LG AI연구원 모델 K-EXAONE의 MTP(다음 토큰을 미리 짐작하는 층) 지원도 들어갔다. H200 두 장에서 요청 하나를 처리할 때 95.2에서 115.4tok/s로 빨라졌지만, 기본값인 3개씩 짐작하면 84.4tok/s로 오히려 느려져 1개가 권장된다. 동시 요청 4개에서도 이득이 없었다. 모두 PR 작성자가 잰 값이고, BitNet PR에는 속도 수치가 없다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://github.com/ggml-org/llama.cpp/pull/36177" target="_blank" rel="noopener">PR #36177 (BitNet 2B4T)</a> · <a href="https://github.com/ggml-org/llama.cpp/pull/36005" target="_blank" rel="noopener">PR #36005 (K-EXAONE MTP)</a> · <a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13799" target="_blank" rel="noopener">llama.cpp b13799 릴리스</a></div>
+</article>
+<article class="card" id="a2-3">
+  <div class="meta"><span class="kind k-blog">블로그</span>12/29 · Sulat AI &amp; Tech News</div>
+  <h3>95B 모델 Mistral 5 Nano, GPU 메모리 16GB서 115tok/s…24GB면 2.6배</h3>
+  <ul class="glance"><li>38GB로 줄인 2~3bit판, RAM 32GB PC 기준</li><li>8GB 46 → 16GB 115 → 24GB 297tok/s(코드)</li><li>짧은 코딩은 30B 모델이 같은 점수, 시간은 약 3분의 1</li></ul>
+  <div class="body"><p>Sulat이 전체 95B, 토큰당 약 7B만 쓰는 MoE 모델 Mistral 5 Nano를 GPU 메모리 크기별로 쟀다. 대부분 2~3bit로 줄인 Strata Compact판(38GB)을 RAM 32GB 장비에서 돌렸다. 코드 생성 속도는 8GB에서 46.4, 12GB 62.5, 16GB 114.8, 24GB 297.1, 32GB 327.3tok/s였다. 1만 6천 토큰 로그를 읽는 대기 시간은 8GB 12.6초, 16GB 2.1초였다.</p><p>24GB에서 속도가 뛰는 이유는 다음에 쓸 expert가 이미 GPU에 있는 비율이다. 16GB에서는 절반이 안 됐고 24GB에서는 열 번 중 아홉 번을 넘었다. 실행 프로그램의 영향도 컸다. 같은 16GB 조건에서 Strata는 114.8, 다른 엔진은 27.4tok/s였다. GPU 메모리와 실행 프로그램을 함께 따져야 속도를 짐작할 수 있다는 뜻이다.</p><p>필자가 만든 12개 과제에서 Nano는 검사 60개를 모두 통과했다. 그런데 GPU에 통째로 들어가는 30B 모델 Muse Glimmer 1.5도 같은 점수를 냈고, 걸린 시간은 2분 56초 대 1분 3초였다. 시험 장비는 실제 16GB 카드가 아니라 RTX 5090의 메모리 일부를 막아 둔 것이라 가장 유리한 조건이다. 필자도 모델 순위를 매길 만한 시험은 아니라고 했다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://news.sulat.com/2026/12/30/mistral-nano-small-gpu/" target="_blank" rel="noopener">Sulat 실측</a> · <a href="https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview" target="_blank" rel="noopener">Mistral 5 Nano 모델 카드</a></div>
+</article>
+<article class="card" id="a2-4">
+  <div class="meta"><span class="kind k-com">커뮤니티</span>12/29 · Hacker News · AmaFloat</div>
+  <h3>양자화 없이 Qwen4 35B를 4GB 노트북에서…속도는 초당 7토큰</h3>
+  <ul class="glance"><li>가중치를 비트까지 그대로 두고 크기만 33% 축소</li><li>자주 쓰는 expert를 캐시해 32GB 예산서 57.1tok/s</li><li>HN 16점·댓글 9개, &quot;4GB는 홍보 문구&quot; 지적도</li></ul>
+  <div class="body"><p>개발자 Ama12가 29일 밤(한국 시간) Show HN에 무손실 압축 실행기 AmaFloat를 올려 16점·댓글 9개를 받았다. BF16 가중치의 윗바이트만 허프만 부호로 줄이고 GPU가 계산하면서 바로 푼다. Qwen4-35B-A3B는 113.6GB에서 76.3GB로 작아진다. 양자화와 달리 값이 비트 단위로 같아 perplexity도 3.9453으로 동일하다고 한다.</p><p>제목의 &#x27;4GB 노트북&#x27;은 RTX 3050 4GB와 RAM 16GB에서 expert를 SSD에서 읽어 오는 방식이고, 속도는 약 7tok/s다. GPU 메모리를 32GB까지 쓰면 자주 쓰는 expert를 GPU에 남기는 캐시로 57.1tok/s가 나온다. 미리 정한 자리에 두는 방식보다 2.6배 빠르고, 필요한 expert의 89.8%를 GPU에서 찾았다는 설명이다.</p><p>댓글에서는 무손실이 사실이면 기술적으로 뛰어나지만 4GB는 홍보 문구이고 32GB에서 57.1tok/s도 느리다는 지적이 나왔다. 16GB 노트북에서 Mistral 5 Nano를 돌리고 싶다는 요청도 있었다. 수치는 모두 개발자가 잰 값이다. 저장소의 최신 설명은 직접 열지 못해, 노트북 속도와 캐시 수치는 이를 옮긴 요약 글로 확인했다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://github.com/AmaLS367/AmaFloat" target="_blank" rel="noopener">AmaFloat 저장소</a> · <a href="https://huggingface.co/AmaLS367/Qwen4-35B-A3B-AmaFloat" target="_blank" rel="noopener">Qwen4-35B-A3B-AmaFloat 모델 카드</a> · <a href="https://wpnews.pro/news/show-hn-running-qwen4-35b-a3b-without-quantization-on-a-4gb-laptop-gpu" target="_blank" rel="noopener">WPNews(저장소 설명 요약)</a><span class='sep'>|</span><span class='lk'>토론</span> <a href="https://news.ycombinator.com/item?id=51102408" target="_blank" rel="noopener">Hacker News</a></div>
+</article>
+<article class="card" id="a2-5">
+  <div class="meta"><span class="kind k-off">1차 자료</span>12/30 · tinytranslate (GitHub)</div>
+  <h3>45MB로 82개 언어를 기기에서 번역…텔레그램 음성 모델 개발자의 새 공개</h3>
+  <ul class="glance"><li>모델을 5조각으로 나눠 필요한 언어만 내려받기</li><li>언어 추가는 약 10MB, 영어를 거치지 않는 번역</li><li>아직 개발 초기, 품질 점수는 확인 못 함</li></ul>
+  <div class="body"><p>텔레그램이 공개한 음성 인식 모델 TinyASR의 코드를 관리하는 개발자 dkaraush가 번역 모델 tinytranslate를 공개했고, 30일 새벽(한국 시간) HN에 올라왔다. 휴대폰, PC, 웹 브라우저 안에서 82개 언어를 번역하는 양자화 모델이다. 첫 번역에 약 45MiB, 원문 언어를 하나 더할 때마다 약 10MiB만 받으면 된다.</p><p>비결은 분할이다. 24MiB짜리 공통 몸통에 언어별 입력부와 출력부를 갈아 끼운다. 브라우저 번역에 쓰이는 Bergamot은 보통 언어 모델 두 개를 받아 영어를 거쳐 번역한다. 앞서 24일 공개된 TinyASR도 같은 발상으로, 언어 묶음당 30~38MiB에 INT4 가중치를 쓰고 RAM은 약 46MB다. 개발사 측정으로 갤럭시 Z 폴드7에서 실시간의 약 39배로 받아쓴다.</p><p>tinytranslate 저장소에는 개발 초기라고 적혀 있다. 비교 시험 페이지는 있지만 점수가 본문으로 읽히지 않아 번역 품질과 속도는 확인하지 못했고, HN 반응도 3점에 댓글이 없다. 라이선스는 tinytranslate가 Apache 2.0, TinyASR이 GPL-3.0 이상이라 제품에 넣을 때 조건이 다르다. 텔레그램 회사 차원의 발표인지도 확인되지 않았다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://github.com/dkaraush/tinytranslate" target="_blank" rel="noopener">tinytranslate 저장소</a> · <a href="https://dkaraush.github.io/tinytranslate/benchmark.html" target="_blank" rel="noopener">비교 시험 페이지</a> · <a href="https://huggingface.co/TelegramMessenger/TinyASR" target="_blank" rel="noopener">TinyASR 모델 카드</a> · <a href="https://analyticsindiamag.com/ai-news/telegram-just-open-sourced-a-family-of-tiny-speech-models" target="_blank" rel="noopener">Analytics India Magazine(TinyASR)</a><span class='sep'>|</span><span class='lk'>토론</span> <a href="https://news.ycombinator.com/item?id=51107265" target="_blank" rel="noopener">Hacker News</a></div>
+</article>
+</section>
+<section id="f3">
+  <h2>3. 펌웨어 · 임베디드 <span class="cnt">5건</span></h2>
+  <div class="flow"><div class="fl">흐름</div><ul><li>40C3 셋째 날의 공통 질문은 &#x27;기기 안의 펌웨어를 누가 바꾸고 누가 확인하나&#x27;, 전력 설비와 전기차 배터리, CPU 마이크로코드까지 같은 문제로 연결</li><li>서명 검증은 기능이 있는 것만으로 부족, 따로 켜야 하는데 꺼져 있거나 우회되면 소용없고 반대로 소유자에게는 내부를 못 보는 벽이 되기도</li><li>디버깅 장비에도 AI 연결이 기본 구성으로 들어오는 중, 99달러 로직 분석기가 coding agent용 MCP 서버를 함께 제공</li><li>GL.iNet은 12월 29일 포럼에서 uhttpd 수정이 &quot;아직 진행 중&quot;이라고 답변, OpenWrt 24.10.9와 Espressif의 NimBLE 공지는 새 소식 확인 못 함</li></ul></div>
+  
+<article class="card" id="a3-1">
+  <div class="meta"><span class="kind k-off">1차 자료</span>12/29 · 40C3 (Midnight Blue) · CERT Polska</div>
+  <h3>펌웨어를 망가뜨려 교체하게 만드는 공격, 40C3서 유형 정리해 공개</h3>
+  <ul class="glance"><li>작년 폴란드 풍력·태양광 30곳 이상 피해가 출발점</li><li>펌웨어 시작 지점에 0xFF 240바이트 넣자 무한 재부팅</li><li>서명 검증을 지원한 기기도 모두 꺼진 상태</li></ul>
+  <div class="body"><p>보안 회사 Midnight Blue의 Jos Wetzels와 Wouter Bokslag가 12월 29일 밤(KST) 40C3에서 임베디드 기기를 못 쓰게 만드는 &#x27;와이퍼&#x27; 악성코드를 다뤘다. 2025년 12월 폴란드에서 풍력·태양광 발전소 30곳 이상이 당한 공격이 중심 사례다. 일부 기기는 현장에서 통째로 교체해야 했고, 발표자들은 이런 공격 기법을 처음으로 공개 분류했다고 소개했다.</p><p>폴란드 침해사고대응팀 CERT Polska의 올해 1월 보고서에 과정이 자세히 나온다. 공격자는 Hitachi RTU560 제어기에 기본 계정으로 들어가 펌웨어 시작 지점에 0xFF 240바이트를 끼워 올렸고, 기기는 재부팅만 반복했다. 서명을 확인하는 secure update를 지원하는 기기도 전부 이 기능이 꺼져 있었다. 켜져 있었어도 우회 취약점 CVE-2024-2617이 있었다.</p><p>발표 초록은 보호 계전기의 펌웨어 서명 검증 결함 CVE-2024-8036도 공격에 쓰였다고 적었다. 하지만 CERT 1월 보고서에서는 이 번호를 찾지 못했고, 계전기 피해는 기본 계정으로 파일을 지운 것으로 설명돼 있다. 발전 자체는 멈추지 않았다. 발표 영상은 보지 않고 초록과 보고서로 정리했으며, 분류 체계의 세부 내용은 확인하지 못했다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://fahrplan.events.ccc.de/congress/2026/fahrplan/event/40c3-2987-have-you-tried-turning-it-off-and-on-again-the-rising-threat-of-destructive-embedded-wiper-malware-against-critical-infrastructure/" target="_blank" rel="noopener">40C3 발표 초록</a> · <a href="https://cert.pl/uploads/docs/CERT_Polska_Energy_Sector_Incident_Report_2025.pdf" target="_blank" rel="noopener">CERT Polska 보고서 (PDF, 1월)</a> · <a href="https://db.gcve.eu/vuln/cve-2024-8036" target="_blank" rel="noopener">CVE-2024-8036</a> · <a href="https://media.ccc.de/v/40c3-2987-have-you-tried-turning-it-off-and-on-again-the-rising-threat-of-destructive-embedded-wiper-malware-against-critical-infrastructure" target="_blank" rel="noopener">40C3 발표 영상</a></div>
+</article>
+<article class="card" id="a3-2">
+  <div class="meta"><span class="kind k-off">1차 자료</span>12/29 · 40C3 (Felix Domke · Sean &quot;xobs&quot; Cross)</div>
+  <h3>테슬라 배터리 관리 장치 분석…&quot;고장 기준, 제조사가 몰래 바꿀 수 있다&quot;</h3>
+  <ul class="glance"><li>고장 난 배터리가 소프트웨어 업데이트 뒤 &#x27;정상&#x27; 판정</li><li>CAN 통신 기록 약 100GB를 모아 분석</li><li>기준값은 서명으로 보호, 소유자는 읽을 수 없다는 주장</li></ul>
+  <div class="body"><p>임베디드 역분석으로 알려진 Felix Domke와 오픈 하드웨어 개발자 Sean &quot;xobs&quot; Cross가 12월 29일 밤(KST) 40C3에서 테슬라 고전압 배터리 관리 장치(HVBMS)를 분석한 결과를 발표했다. 산 지 30개월쯤 된 Model 3의 배터리가 2024년 6월 고장 난 것이 계기다. 반년 동안 문제가 되풀이되다 소프트웨어 업데이트 뒤 &#x27;회복&#x27;됐고, 테슬라는 교체가 필요 없다고 했다.</p><p>같은 배터리는 2026년, 기본 보증이 끝난 뒤 다시 고장 났다. 발표자들은 차량 내부 통신인 CAN 기록을 약 100GB 모아 장치가 배터리 상태를 스스로 판정하는 방식을 추적했다. 이들은 제조사가 특정 배터리의 고장 기준값을 원격으로 바꿔도 소유자는 알 수 없다고 주장한다. 변경은 암호 서명으로 보호되고 값을 다시 읽어낼 수도 없다는 이유다.</p><p>펌웨어를 지키는 서명이 소유자의 확인까지 막을 수 있다는 점에서 진단 기록을 어디까지 공개할지 생각하게 하는 사례다. 다만 초록은 제조사가 &#x27;그렇게 할 수 있다&#x27;는 설명이며, 테슬라가 실제로 기준값을 바꿔 고장을 숨겼다는 증거는 초록에서 찾지 못했다. 테슬라의 입장도 확인하지 못했다. 발표 영상은 보지 않고 초록과 영상 소개만 읽었다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://events.ccc.de/congress/2026/hub/en/event/40c3-3074-reverse-engineer-a-tesla-bms-for-fun-and-loss-prevention/" target="_blank" rel="noopener">40C3 발표 초록</a> · <a href="https://media.ccc.de/v/40c3-3074-reverse-engineer-a-tesla-bms-for-fun-and-loss-prevention" target="_blank" rel="noopener">40C3 발표 영상</a></div>
+</article>
+<article class="card" id="a3-3">
+  <div class="meta"><span class="kind k-news">언론</span>12/29 · CNX Software</div>
+  <h3>coding agent가 직접 신호 재는 99달러 오픈 하드웨어 로직 분석기</h3>
+  <ul class="glance"><li>16채널 200MS/s, USB 3.0으로 PC에 바로 전송</li><li>MCP 서버로 캡처와 I2C·SPI·UART 해석을 agent에 맡김</li><li>회로·FPGA·펌웨어·소프트웨어 소스 공개</li></ul>
+  <div class="body"><p>Near Field Supply의 16채널 로직 분석기 Logic Boole 16을 CNX Software가 12월 29일 소개했다. 로직 분석기는 칩 사이에 오가는 디지털 신호를 기록하는 장비다. Spartan-6 FPGA와 USB 3.0 칩을 써서 16채널을 초당 2억 회(200MS/s)로 읽고, 4채널만 쓰면 750MS/s까지 올라간다. 다만 이 고속 모드에서는 트리거를 쓸 수 없다.</p><p>눈에 띄는 점은 MCP 서버와 skill 파일이 함께 온다는 것이다. Claude Code 같은 도구가 기준 전압을 정하고, 캡처를 시작하고, I2C·SPI·UART 신호를 해석할 수 있다. 펌웨어를 고친 agent가 실제 핀의 파형까지 보고 결과를 확인하는 흐름이 가능해진다. 캡처 파일은 PulseView에서도 열리고, 회로는 CERN-OHL-S, 소프트웨어는 GPL, 펌웨어는 MIT 라이선스다.</p><p>99달러는 12월 31일까지의 할인가로 이후 114달러가 되며, 케이스와 연결선은 빠져 있다. 비교 대상인 Sipeed SLogic16U3는 둘을 포함해 69달러지만 일부 기능이 없고 오픈 하드웨어가 아니다. 입력이 절연돼 있지 않아 PC와 접지를 공유하는 점도 주의해야 한다. 성능 수치는 제작사 자료이며 독립 시험 결과는 찾지 못했다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://www.cnx-software.com/2026/12/29/99-16-channel-usb-3-0-open-source-hardware-logic-analyzer-can-work-with-ai-agents-through-an-mcp-server/" target="_blank" rel="noopener">CNX Software</a> · <a href="https://nearfieldsupply.com/boards/logic-boole-16/" target="_blank" rel="noopener">제품 페이지</a> · <a href="https://github.com/mgwalkerjr95/logic-boole-16" target="_blank" rel="noopener">GitHub 저장소</a></div>
+</article>
+<article class="card" id="a3-4">
+  <div class="meta"><span class="kind k-off">1차 자료</span>12/29 · 40C3 · Zenella</div>
+  <h3>AMD Zen 5 마이크로코드를 읽는 도구 공개…연산의 약 80% 해석</h3>
+  <ul class="glance"><li>CPU 안쪽의 비공개 명령어를 패치 파일만으로 역추적</li><li>EPYC 9965용 패치 두 버전에서 78~81% 해석</li><li>읽기만 가능, 의미는 AMD가 확인해 준 것이 아님</li></ul>
+  <div class="body"><p>보안 연구자 Kaya Ercihan과 Antonio Vázquez Blanco가 12월 29일 밤(KST) 40C3에서 AMD CPU의 마이크로코드를 사람이 읽을 수 있게 바꾸는 방법을 발표했다. 마이크로코드는 x86 명령어 아래에서 CPU를 움직이는 내부 코드로, 출시 뒤에도 업데이트로 바뀐다. 이들은 역분석 도구 Binary Ninja용 플러그인 Zenella와 Ghidra용 해석기를 소개했다.</p><p>관건은 명령이 어디서 시작하는지 찾는 일이었다. EPYC 9965용 파일에서는 36바이트 묶음 하나에 64비트 연산 4개와 순서를 정하는 32비트 값 1개가 들어 있었다. 경계를 몇 바이트만 잘못 잡아도 엉뚱한 명령으로 읽힌다고 한다. 문서 없는 펌웨어의 구조를 알아낼 때도 참고할 만한 접근이다. Zenella는 GPL-3.0으로 공개돼 있다.</p><p>발표자들이 밝힌 해석 비율은 두 버전에서 마주친 연산의 약 78~81%다. 전체 실행 흐름이나 모든 명령을 파악했다고 주장하지 않으며, 의미도 AMD가 확인한 것이 아니다. 도구는 암호화를 풀거나 코드를 실행하거나 서명하지 않으므로 CPU를 뚫는 공격과는 다르다. 발표 영상은 보지 않고 초록과 프로젝트 페이지를 읽었다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://fahrplan.events.ccc.de/congress/2026/fahrplan/event/40c3-2986-the-isa-beneath-the-isa-decompiling-amd-zen-5-microcode/" target="_blank" rel="noopener">40C3 발표 초록</a> · <a href="https://zenella.ninja" target="_blank" rel="noopener">Zenella</a> · <a href="https://github.com/ercihan/zenella" target="_blank" rel="noopener">Zenella 저장소</a></div>
+</article>
+<article class="card" id="a3-5">
+  <div class="meta"><span class="kind k-com">커뮤니티</span>12/29 · Hacker News · 40C3</div>
+  <h3>함부르크에 세운 소규모 기판 공장…HN은 &quot;원가를 맞출 수 있나&quot; 논쟁</h3>
+  <ul class="glance"><li>9개월 만에 구축, 연간 기판 수만 장이 목표</li><li>공장 운영 소프트웨어와 구성도 공개 예정</li><li>HN 106점·댓글 59개, 부품 조달과 세금이 쟁점</li></ul>
+  <div class="body"><p>독일 함부르크에 전자기판 공장을 세운 과정을 다룬 40C3 발표가 12월 29일(KST) Hacker News에 올라 106점, 댓글 59개를 받았다. 발표자 Augustin Bielefeld와 Alexander Willer는 약 9개월 동안 공장을 꾸렸고 연간 수만 장 생산을 목표로 한다. 오픈소스 하드웨어를 유럽에서 만들 길을 열겠다며 공장의 소프트웨어와 구성도 공개할 계획이다.</p><p>댓글의 쟁점은 원가였다. 한 이용자는 17달러짜리 이더넷 스위치를 미국에서 만들면 60~120달러가 들 수 있고, 핵심 칩은 주요 유통사에서 구하기도 어렵다고 적었다. 반면 이전 직장이 주문 수량만 맞으면 중국과 비슷한 원가로 미국에서 만들었다는 경험담도 나왔다. EU의 수입 세금이 취미와 창업 단계의 개발을 어렵게 한다는 불만도 있었다.</p><p>원가보다 공급망을 스스로 쥐는 것이 중요하다는 반론도 있었다. 댓글의 가격은 모두 이용자 개인의 추정이나 경험이다. 발표 소개에는 장당 생산 비용이나 지금의 실제 생산량이 없고, 공개하겠다는 자료의 위치도 확인하지 못했다. 발표는 12월 29일 새벽(KST)에 열렸으며, 영상은 보지 않고 초록과 토론을 읽었다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://fahrplan.events.ccc.de/congress/2026/fahrplan/event/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg/" target="_blank" rel="noopener">40C3 발표 초록</a> · <a href="https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg" target="_blank" rel="noopener">40C3 발표 영상</a><span class='sep'>|</span><span class='lk'>토론</span> <a href="https://news.ycombinator.com/item?id=51097384" target="_blank" rel="noopener">Hacker News 토론</a></div>
+</article>
+</section>
+<section id="f4">
+  <h2>4. AI로 개발하기 <span class="cnt">5건</span></h2>
+  <div class="flow"><div class="fl">흐름</div><ul><li>에이전트에게 무엇을 믿고 맡길지 따지는 하루: Claude Desktop의 숨은 검사, Mistral 클라우드 작업 공간 침입, OpenCode의 권한 분리가 모두 &#x27;도구가 어디까지 닿는가&#x27;의 문제</li><li>에이전트가 만든 것을 다시 검사한 사례도 등장: 과거 버그로 만든 자동 검사는 옛 버그는 조금 더 잡았지만, 처음 보는 버그는 하나도 못 잡음</li><li>HN 토론의 중심은 실력과 신뢰: &quot;기술자의 실력이 무뎌진다&quot;는 글에 댓글 142개, &#x27;소프트웨어 공장&#x27;이 왜 필요하냐는 질문에 86개, 후자에는 하루 10시간 일이 15분이 됐다는 경험담과 토큰 낭비라는 반론이 맞섬</li><li>Claude Code는 2.1.358, Codex CLI 정식판은 0.180.0 그대로(0.181.0은 alpha.34까지, 12/30 06:10께 npm 기준): Opus 5.6의 말없는 데이터 변경에 대한 Anthropic 보고서와 수정판도 찾지 못함</li></ul></div>
+  
+<article class="card" id="a4-1">
+  <div class="meta"><span class="kind k-off">공식</span>12/29 · Anthropic 고객센터 · Axios · Hacker News</div>
+  <h3>[후속] Anthropic, 숨은 기기 검사 범위 첫 공개…모바일 앱에도 있었다</h3>
+  <ul class="glance"><li>12/15~27, 개인 요금제 계정의 10% 미만에서 시험</li><li>iOS·Android 앱의 비슷한 시험도 중단, 제거판은 예정</li><li>키 입력 횟수를 세는 기능은 회사 설명에 없음</li></ul>
+  <div class="body"><p>Anthropic이 12월 29일 Claude Desktop의 기기 검사 &#x27;Umber Finch&#x27;에 대한 공식 설명을 올렸다. 12월 15~27일 Free, Pro, Max, Ultra 계정의 10% 미만에 데스크톱 앱으로 시험했고, Team·Enterprise·API 계정과 터미널용 Claude Code는 대상이 아니었다고 한다. 코드가 &quot;시험에 필요한 것보다 넓었다&quot;고 인정했으며, 모은 정보는 법으로 보관해야 하는 것을 빼고 지우는 중이라고 밝혔다.</p><p>새로 드러난 것은 모바일이다. iOS와 Android 앱에도 비슷한 시험 코드가 있었고 지금은 꺼졌다. 데스크톱은 20.3155.2 등에서 코드가 빠졌지만 모바일 제거판은 아직이다. TNW에 따르면 공식 글에는 사과가 없었고, 직원 Addy Osmani가 X에서 &quot;훨씬 투명했어야 했다&quot;며 사과했다. HN에서는 이 공지에 1,078점, 댓글 751개가 달렸다. 들켜서 물러난 것이라는 비판이 많았고, 대형 쇼핑몰도 모으는 수준이라는 반론도 있었다.</p><p>남은 물음도 많다. Axios는 이 도구가 5초 동안 키 입력 횟수와 마우스 움직임을 셀 수 있었다고 전했는데, Decrypt는 회사가 밝힌 수집 목록에 이 내용이 없다고 짚었다. 모바일 시험의 규모와 기간, 계정 정지에 쓰였는지도 공개되지 않았다. HN에는 &#x27;Glistening Summit&#x27;이라는 다른 검사 흔적이 있다는 글도 올랐으나, 근거가 담긴 Reddit 글을 열지 못해 사실인지 확인하지 못했다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" target="_blank" rel="noopener">Anthropic 고객센터 공지</a> · <a href="https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool" target="_blank" rel="noopener">Axios</a> · <a href="https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too" target="_blank" rel="noopener">Decrypt(모바일 앱)</a> · <a href="https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic" target="_blank" rel="noopener">TNW(Osmani 사과)</a> · <a href="https://github.com/LayoutXML/Umber-Finch-check" target="_blank" rel="noopener">실행 흔적 확인 스크립트(비공식)</a><span class='sep'>|</span><span class='lk'>토론</span> <a href="https://news.ycombinator.com/item?id=51097445" target="_blank" rel="noopener">Hacker News</a></div>
+</article>
+<article class="card" id="a4-2">
+  <div class="meta"><span class="kind k-news">언론</span>12/29 · The New Stack · Sulat</div>
+  <h3>과거 버그로 CI 검사 만들게 하니…새 버그 60개는 하나도 못 잡아</h3>
+  <ul class="glance"><li>Claude Code 개발자 &quot;하룻밤에 30~40% 예방 수준&quot;</li><li>외부 시험, 옛 버그 60개 중 32개→Codex 36·Claude 34개</li><li>한 번 만든 규칙은 추가 AI 비용 없이 계속 실행</li></ul>
+  <div class="body"><p>Claude Code를 만든 Boris Cherny가 공개한 지시문을 The New Stack이 12월 29일(KST) 소개했다. 저장소의 옛 버그를 모두 살펴보고, 그것을 막았을 CI 검사(코드를 올릴 때마다 도는 자동 검사)를 만들라는 내용이다. 타입 검사와 lint 규칙처럼 단순한 방법을 먼저 쓰게 했다. 목표는 90%였지만 Claude Code 저장소에서 밤새 돌려 30~40%에 닿았다고 한다. 표본 수와 측정 방법은 밝히지 않았다.</p><p>앞서 Sulat의 JP Caparas가 공개 가계부 앱 Actual Budget으로 직접 시험했다. 10월 말 코드에 옛 버그 60개를 하나씩 되살리자 기존 테스트는 32개를 잡았고, Codex가 만든 검사를 더하면 36개, Claude Code는 34개였다(늘어난 2개는 다른 코드 때문에 걸린 것이라고 AgentsPulse는 정리했다). 11~12월에 고쳐진 버그 60개는 두 쪽 모두 하나도 잡지 못했다. 대신 코드에 남아 있던 실제 버그를 몇 개 찾아냈다.</p><p>옛 실수가 되풀이되는 것을 막는 데는 쓸 만하지만, 새 버그까지 막아 준다고 기대하기는 어렵다는 결론이다. Codex는 약 45분에 파일 45개, Claude Code는 3시간 남짓에 315개를 바꿔 검토 부담도 달랐다. 다만 저장소 하나에서 한 번씩만 돌린 시험이고, Caparas는 OpenAI와 Devin 등의 홍보대사라고 스스로 밝혔다. 두 도구의 우열을 가리는 자료로 보기는 어렵다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://thenewstack.io/claude-generated-ci-checks/" target="_blank" rel="noopener">The New Stack</a> · <a href="https://news.sulat.com/2026/12/28/cherny-past-bugs-prompt/" target="_blank" rel="noopener">Sulat - 버그 120개로 한 시험(12/27)</a> · <a href="https://agentspulse.github.io/tutorials/claude-code-bug-prevention-results/" target="_blank" rel="noopener">AgentsPulse - 두 결과 비교</a></div>
+</article>
+<article class="card" id="a4-3">
+  <div class="meta"><span class="kind k-blog">블로그</span>12/28 · Inside China · Hacker News</div>
+  <h3>DeepSeek 커널 개발자 &quot;내 칼은 여전히 날카롭지만 칼 쓰는 시대가 아니다&quot;</h3>
+  <ul class="glance"><li>하반기부터 AI가 커널 설계와 구현까지 맡기 시작</li><li>손 최적화로 화웨이 칩 연산 유닛 사용률 98% 넘긴 인물</li><li>지금은 에이전트 기록 검토와 학습 데이터 작성이 일</li></ul>
+  <div class="body"><p>DeepSeek에서 연산 커널(칩에서 직접 도는 저수준 계산 코드)을 만드는 Liu Shengyu의 2026년 회고가 영어로 옮겨져 HN에서 377점, 댓글 201개를 받았다. V4.1의 핵심 어텐션 커널을 맡았고, 화웨이용 커널에서는 연산 유닛 사용률을 98% 넘게 끌어올렸다고 한다. 하드웨어 바로 위의 최적화를 손으로 하던 사람이 자기 일이 에이전트로 넘어가는 과정을 적은 글이다.</p><p>예전에는 커널 하나에 설계 하루, 작성 하루, 디버깅 반나절, 최적화 이삼일이 걸렸다. 하반기 들어 AI가 처음에는 주변 작업을, 이어 설계와 구현까지 맡기 시작했다. 지금 Liu가 하는 일은 에이전트의 작업 기록을 검토하고 학습 데이터를 만들며 피드백을 주는 것이다. &quot;사람이 끼어 있는 곳이 곧 진화 속도의 병목&quot;이라고도 썼다.</p><p>모델이 다 해낸다는 뜻은 아니다. 커널 문제 대부분을 풀 수 있게 되는 것은 아직 앞으로의 목표로 적었다. 98%는 본인이 밝힌 값이고, 에이전트가 짠 커널의 성능이나 줄어든 시간을 잰 수치는 없다. 영어판은 Fred Gao가 AI의 도움을 받아 옮겼으며 중국어 원문과 대조하지 못했다. 읽은 HN 댓글은 커널 기술보다 미중 AI 경쟁과 공개 모델 이야기가 많았다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer" target="_blank" rel="noopener">Inside China - 영어 번역</a><span class='sep'>|</span><span class='lk'>토론</span> <a href="https://news.ycombinator.com/item?id=51093131" target="_blank" rel="noopener">Hacker News</a></div>
+</article>
+<article class="card" id="a4-4">
+  <div class="meta"><span class="kind k-news">언론</span>12/29 · BleepingComputer · Hacker News</div>
+  <h3>Mistral 코딩 에이전트 작업 공간 침입…&quot;넣어 둔 키 모두 교체하라&quot;</h3>
+  <ul class="glance"><li>11/3~4에 만든 Vibe 샌드박스 일부에 외부인 접근</li><li>소스 코드·올린 파일·대화 기록이 노출됐을 가능성</li><li>고객 안내는 약 7주 뒤인 12/24에 시작</li></ul>
+  <div class="body"><p>프랑스 Mistral AI가 코딩·업무용 AI 도구 Vibe의 클라우드 샌드박스(에이전트가 코드를 돌리는 격리된 작업 공간) 일부에 외부인이 들어왔다고 밝혔다. BleepingComputer에 따르면 대상은 11월 3~4일에 만들어져 공격 당시 켜져 있던 것이다. 회사는 몇 시간 안에 막고 도난당한 인증 정보를 폐기했으며, 11월 4일 이후 Vibe에 넣은 정보는 영향이 없다고 했다.</p><p>회사는 각 샌드박스에 무엇이 있었고 무엇이 복사됐는지 정확히 확인할 수 없다고 했다. 연결한 GitHub 저장소의 코드, 올린 파일, 대화 기록이 포함될 수 있어, 안에 두었던 비밀번호와 API 키를 모두 바꾸라고 안내했다. HN에서는 샌드박스가 오히려 안심하게 만든다며, 키를 안에 넣지 말고 외부 프록시가 대신 붙이게 하고 바깥 통신은 기본으로 막으라는 조언이 나왔다.</p><p>침입 경로와 처음 알아챈 시점, 피해 고객 수는 공개되지 않았다. GitHub 토큰이 도난당했거나 악용됐다는 공개 증거도 없다. AlternativeTo는 월요일(12/28)까지 Mistral의 공개 보안 권고 페이지에 이 사건이 없었다고 적었다. 회사의 고객 메일 원문은 찾지 못해 보도로 정리했다. 기사 자체는 12월 29일 새벽(KST)에 나왔고, 이후 HN에 퍼졌다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/" target="_blank" rel="noopener">BleepingComputer</a> · <a href="https://mlq.ai/news/mistral-ai-warns-vibe-users-an-unidentified-third-party-accessed-coding-sandboxes-created-nov-3-4/" target="_blank" rel="noopener">MLQ.ai - 경과와 미확인 사항</a> · <a href="https://alternativeto.net/news/2026/12/mistral-ai-confirms-intrusion-into-vibe-sandboxes-exposed-customer-code-and-session-data" target="_blank" rel="noopener">AlternativeTo</a><span class='sep'>|</span><span class='lk'>토론</span> <a href="https://news.ycombinator.com/item?id=51091536" target="_blank" rel="noopener">Hacker News</a></div>
+</article>
+<article class="card" id="a4-5">
+  <div class="meta"><span class="kind k-off">공식</span>12/29 · OpenCode (GitHub)</div>
+  <h3>OpenCode 2.7.0, 셸 규칙만으로는 못 막는 권한 생겨 설정 점검 필요</h3>
+  <ul class="glance"><li>opencode api 호출은 새 권한 opencode_api로 분리</li><li>webfetch 도구 삭제, 웹 요청은 코드 실행 경로로 통합</li><li>실험 기능 5개 상시 적용, 꺼 둔 설정은 무시</li></ul>
+  <div class="body"><p>오픈소스 코딩 에이전트 OpenCode가 12월 29일 2.7.0을 냈다. 가장 눈여겨볼 것은 권한이다. 에이전트가 OpenCode 자체 기능을 부르는 &#x27;opencode api&#x27;는 지금까지 셸 규칙으로 막았지만, 이제 opencode_api라는 별도 권한을 따른다. 기본 plan 에이전트에서는 막혀 있다. 셸을 제한해 쓰던 곳은 이 규칙을 따로 넣어야 할 수 있다.</p><p>웹 페이지를 읽던 webfetch 도구도 없어졌다. 웹 요청은 에이전트가 짧은 코드를 실행하는 Code Mode 안의 fetch로 옮겼고, webfetch 권한은 그대로 적용된다. 코드 실행(execute)을 막아 둔 맞춤 에이전트는 이를 허용해야 웹을 읽을 수 있다. 하위 에이전트는 뒤에서 도는 작업이 끝나야 결과를 보고하고, Code Mode의 셸 명령에는 기본 10분 제한이 붙었다.</p><p>subagent_join 등 실험 기능 5개는 늘 켜진 상태가 돼, 설정에서 false로 꺼 둔 항목은 더 이상 먹히지 않는다. 직접 지정한 헤더가 기본 인증 헤더를 덮어쓰게 바뀐 점도 사내 게이트웨이를 쓰는 곳은 살펴볼 만하다. 릴리스 노트를 기준으로 정리했으며, 직접 설치해 확인하지는 않았고 이용자 반응도 찾지 못했다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://github.com/anomalyco/opencode/releases/tag/v2.7.0" target="_blank" rel="noopener">OpenCode v2.7.0 릴리스</a> · <a href="https://tesseract.dev/reports/coding-agents/opencode/2.7.0/" target="_blank" rel="noopener">Tesseract - 변경 사항 정리</a></div>
+</article>
+</section>
+<section id="f5">
+  <h2>5. 개발 트렌드 <span class="cnt">5건</span></h2>
+  <div class="flow"><div class="fl">흐름</div><ul><li>오래된 기반 코드에서 큰 결함이 연달아 나옴: 14년 된 리눅스 TCP 원격 결함과 26년 묵은 glibc 결함의 공격 방법이 같은 날 공개됨</li><li>고친 코드는 있는데 받을 수 없는 구간이 문제: ConfusedTCP는 최신 커널엔 반영됐지만 서버에서 많이 쓰는 6.12·6.6·6.1 계열은 아직 수정판이 없음</li><li>Ansible Galaxy 사고의 초점이 &quot;무엇이 바뀌었나&quot;에서 &quot;누구의 토큰이 샜나&quot;로 이동: 공개 버전에서는 악성 변경이 나오지 않았지만 토큰과 관리자 정보가 공개 로그에 노출됨</li><li>오픈소스를 누가 돈 내고 유지하나: man-pages 중단의 배경은 후원사 감소로 드러났고 HN 토론은 댓글 446개로 늘어남</li></ul></div>
+  
+<article class="card" id="a5-1">
+  <div class="meta"><span class="kind k-off">1차 자료</span>12/30 · oss-security · Juan Agustin Niccolini</div>
+  <h3>리눅스 TCP 원격 메모리 손상 &#x27;ConfusedTCP&#x27;…6.12·6.6·6.1은 아직 수정판 없음</h3>
+  <ul class="glance"><li>IPv4·IPv6를 함께 쓰는 서버, 로그인 없이 공격 가능</li><li>Ubuntu 24.04+nginx, 48분 만에 커널 정지</li><li>7.4·7.3.11·6.18.71에서 수정, 나머지는 임시 차단</li></ul>
+  <div class="body"><p>리눅스 커널의 TCP 처리에서 원격으로 메모리를 망가뜨릴 수 있는 결함 ConfusedTCP(CVE-2026-157840)가 12/30 04:01(KST) oss-security에 공개됐다. IPv6 소켓이 IPv4로 통신 중인지 커널이 잘못 판단하는 문제로, 로그인 없이 원격으로 메모리를 망가뜨리는 것은 2012년 v3.6부터 가능했다. 7.4와 안정판 7.3.11, 6.18.71에서 고쳤지만 6.12, 6.6, 6.1 계열은 29일 기준 수정판이 없다.</p><p>공격자는 특정 값을 맞힐 때까지 패킷을 대량으로 보내야 한다. 발견자 시험에서는 기본 설정의 Ubuntu 24.04와 nginx 서버가 48분 만에 멈췄다. IPv4와 IPv6를 함께 지원하고 TCP 포트가 열려 있으면 대상이 된다. 원격 코드 실행은 커널 주소를 무작위로 섞는 보호 기능(KASLR)을 끄고 값 하나를 미리 준 실험실에서만 성공했다. 공격 코드는 남은 계열이 고쳐질 때까지 공개하지 않는다고 한다.</p><p>임시 대책은 127.0.0.6이 적힌 ICMP &#x27;도달 불가&#x27; 패킷을 iptables로 막는 것이다. 재부팅하면 풀리고, 자체 IPv4 주소가 있는 컨테이너에는 따로 넣어야 한다. HN에서는 메일링 리스트 보관본의 명령이 깨져 있다는 지적과 함께 고친 명령이 올라왔다. 한편 29일에는 조각난 IPv6 패킷으로 서버 방화벽을 우회하는 별개의 커널 결함 BunkerBuster(CVE-2026-157642)도 보도됐다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://www.openwall.com/lists/oss-security/2026/12/29/9" target="_blank" rel="noopener">oss-security 공지</a> · <a href="https://agus.red/ConfusedTCP" target="_blank" rel="noopener">발견자 분석</a> · <a href="https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html" target="_blank" rel="noopener">The Hacker News(BunkerBuster)</a><span class='sep'>|</span><span class='lk'>토론</span> <a href="https://news.ycombinator.com/item?id=51109304" target="_blank" rel="noopener">Hacker News</a></div>
+</article>
+<article class="card" id="a5-2">
+  <div class="meta"><span class="kind k-news">언론</span>12/29 · Lava Security · StepSecurity · BleepingComputer</div>
+  <h3>[후속] Ansible Galaxy 침해 경로 공개…GitHub 토큰 62개가 공개 로그에 노출</h3>
+  <ul class="glance"><li>문서 생성 단계에서 업로드한 코드가 실행됨</li><li>공개 버전 1,026개 점검, 악성 변경은 못 찾음</li><li>GitHub로 로그인한 적 있으면 연결 해제 권고</li></ul>
+  <div class="body"><p>어제 다룬 Ansible Galaxy 침해의 경로가 나왔다. Lava Security의 29일 분석에 따르면 공격자는 12/7 약 16분 동안 collection 6종을 14개 버전으로 올렸다. Galaxy가 설명서를 만들려고 ansible-doc을 돌리면 그 안의 코드가 서버에서 실행됐고, 오류로 끝난 출력이 누구나 보는 가져오기 로그에 남았다.</p><p>Lava는 로그에서 Galaxy API 토큰 31개, GitHub 사용자 토큰 62개, 운영 DB 비밀번호, 관리자 4명의 비밀번호 해시를 확인했다고 밝혔다. StepSecurity는 12/7~26에 올라온 318종 1,026개 버전을 공개 미러로 살펴 악성 변경을 찾지 못했다. 다만 미러에 남은 것만 본 결과라 &quot;안전 판정은 아니다&quot;라고 못 박았고, 같은 버전으로 다시 올라온 16건 중 9건은 원본을 복원하지 못했다.</p><p>두 회사는 GitHub 설정에서 &#x27;Ansible Galaxy&#x27; 앱 연결을 해제하고 게시용 토큰을 바꾸라고 권한다. 사내에 Galaxy NG나 Private Automation Hub를 직접 운영하면 run_ansible_doc을 False로 꺼야 한다. Red Hat은 27일 공개 저장소 설정에서 이 단계를 껐지만 원인과 영향 범위는 아직 발표하지 않았다. 노출된 GitHub·Galaxy 토큰이 악용됐는지는 알려지지 않았고, 확인한 시점까지 복구 일정도 없다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://lava.security/blog/ansible-galaxy-zero-day-breach" target="_blank" rel="noopener">Lava Security 기술 분석</a> · <a href="https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure" target="_blank" rel="noopener">StepSecurity 점검 결과</a> · <a href="https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/" target="_blank" rel="noopener">BleepingComputer</a> · <a href="https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041" target="_blank" rel="noopener">Ansible 포럼 공지</a><span class='sep'>|</span><span class='lk'>토론</span> <a href="https://news.ycombinator.com/item?id=51090466" target="_blank" rel="noopener">Hacker News</a></div>
+</article>
+<article class="card" id="a5-3">
+  <div class="meta"><span class="kind k-blog">블로그</span>12/30 · Wakefield · Hacker News</div>
+  <h3>26년 묵은 glibc 결함으로 비밀번호 없이 root…배포판 10여 종에서 재현</h3>
+  <ul class="glance"><li>환경 변수 OUTPUT_CHARSET을 걸러내지 않은 탓</li><li>수정판은 12/8 공개, 이번엔 공격 과정 설명</li><li>번역 파일이 없는 서버·컨테이너는 대부분 제외</li></ul>
+  <div class="body"><p>보안업체 Wakefield가 리눅스 기본 C 라이브러리 glibc의 결함(CVE-2026-136270)으로 일반 사용자가 root 권한을 얻는 과정을 설명한 글이 30일 새벽 HN에 올라 129점·댓글 26개를 얻었다. su 같은 관리자 권한 프로그램이 오류 문구의 문자 집합을 정하는 환경 변수 OUTPUT_CHARSET을 그대로 믿는 것이 원인이다. 결함은 12/8 이미 고쳐졌다.</p><p>회사 시험에서 Debian 12는 두 번에 한 번꼴, Ubuntu 24.04와 26.04 데스크톱은 170~260번에 한 번꼴로 root를 얻었다. RHEL 8·9 계열, Fedora 45, Arch도 대상이다. 번역 파일이 하나 이상 깔려 있어야 해서 Ubuntu 서버판과 대부분의 컨테이너 이미지는 빠지지만, 공식 postgres 이미지는 예외였다. 한국어 등 번역을 설치한 데스크톱은 이 조건에 들 수 있다.</p><p>원격 공격은 아니고 이미 계정이 있어야 한다. Ubuntu 22.04 이상은 수정판이 나왔고, 20.04 이하는 Ubuntu 보안 페이지에 취약으로 표시돼 있다. Wakefield는 자사 AI 에이전트가 조사 두 시간 만에 root를 얻었다고 주장하며 공격 코드는 싣지 않았다. HN에서는 글이 AI가 쓴 듯해 읽기 어렵다는 불만과, 번역문을 printf 형식 문자열로 넘기는 관행이 진짜 문제라는 의견이 나왔다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://wakefield.co/research/glibc-local-privilege-escalation" target="_blank" rel="noopener">Wakefield 분석</a> · <a href="https://ubuntu.com/security/CVE-2026-136270" target="_blank" rel="noopener">Ubuntu 보안 페이지</a> · <a href="https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html" target="_blank" rel="noopener">The Hacker News(12/9 첫 보도)</a><span class='sep'>|</span><span class='lk'>토론</span> <a href="https://news.ycombinator.com/item?id=51109070" target="_blank" rel="noopener">Hacker News</a></div>
+</article>
+<article class="card" id="a5-4">
+  <div class="meta"><span class="kind k-com">커뮤니티</span>12/29 · Hacker News · Stratosphere Lab</div>
+  <h3>1988년 Morris Worm 원본 소스, 38년 만에 재판 자료 테이프에서 찾아</h3>
+  <ul class="glance"><li>관련자 30여 명에게 연락해 백업 6벌 확보</li><li>개발 과정과 첫 버퍼 오버플로 공격 코드 확인</li><li>공개된 파일은 일부라는 HN 지적</li></ul>
+  <div class="body"><p>인터넷을 처음으로 크게 마비시킨 악성 프로그램 Morris Worm의 원본 소스를 Stratosphere Lab의 Sebastian Garcia가 찾아 40C3에서 발표했다. 당시 분석에 참여한 30여 명에게 연락한 끝에, 재판에 관여한 한 기관이 보관하던 자기 테이프의 사본을 받았다. 기관 이름은 밝힐 수 없다고 했다. HN에서 376점·댓글 78개를 얻었다.</p><p>자료에는 1988/10/15~11/2 사이의 백업 6벌이 있어 기능이 하나씩 붙는 과정이 보인다. 10/7 날짜의 fhack.c는 실제로 동작하는 원격 버퍼 오버플로 공격 코드다. 웜이 7번에 1번꼴로 중복 감염을 허용해 인터넷이 멈췄다는 통설도 다시 따졌다. 모의실험에서는 이 비율을 0으로 낮춰도 마비됐는데, 종료하기로 한 웜이 실제로 꺼지기까지 약 23분이 걸렸기 때문이라는 설명이다.</p><p>HN에서는 약 300개 파일 가운데 18개만 올라왔고 내장 비밀번호 목록 등이 빠졌다는 지적이 나왔다. 공개본이 원본인지 역분석본인지 묻는 댓글도 있었지만, 주석과 조건부 컴파일 표시가 남아 있어 원본으로 보인다는 답이 붙었다. 글에는 해시나 보관 이력 같은 엄밀한 진본 증명은 없고, 기존 메모리 덤프와 역분석 결과에 맞는지를 근거로 들었다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm" target="_blank" rel="noopener">Stratosphere Lab 글</a><span class='sep'>|</span><span class='lk'>토론</span> <a href="https://news.ycombinator.com/item?id=51095312" target="_blank" rel="noopener">Hacker News</a></div>
+</article>
+<article class="card" id="a5-5">
+  <div class="meta"><span class="kind k-news">언론</span>12/29 · Linuxiac · It&#x27;s FOSS</div>
+  <h3>[후속] man-pages 중단 이유는 후원사 감소…5곳에서 3곳으로</h3>
+  <ul class="glance"><li>남은 후원금은 2년째 그대로, 물가 상승분도 못 따라감</li><li>Google의 shadow 보상금도 끊긴 듯</li><li>useradd 등 shadow 도구는 다른 관리자가 남아 있음</li></ul>
+  <div class="body"><p>어제 확인하지 못했던 man-pages 관리 중단의 배경이 보도됐다. Linuxiac과 It&#x27;s FOSS가 전한 Alejandro Colomar의 메일에 따르면 후원사가 다섯 곳에서 세 곳으로 줄었고, 기대했던 증액도 없었다. 해마다 후원을 갱신하는 데 몇 달씩 걸려 지원이 이어질지 늘 불확실했다고 한다. 떠난 두 곳의 이름과 금액은 공개되지 않았다.</p><p>함께 멈추는 shadow(계정·비밀번호 도구)는 Google의 오픈소스 보안 보상 프로그램에서 받던 돈도 끊긴 것으로 보인다고 했다. 독일 정부가 세운 후원 기관 Sovereign Tech Agency에 낸 요청에는 답이 없었다. Linux Foundation은 후원사 사이를 조율했을 뿐 직접 돈을 대지는 않았다고 한다. 모두 Colomar 쪽 설명이며 상대 쪽 입장은 찾지 못했다.</p><p>지금 있는 설명서는 그대로 쓸 수 있다. 다만 It&#x27;s FOSS는 새 커널과 glibc 기능의 문서가 빠지거나 오류 수정이 늦어질 수 있다고 봤다. HN 토론은 985점·댓글 446개로 커졌고, 소액 정기 후원을 받자는 제안과 대기업이 문서 작성자 인건비를 대야 한다는 의견이 이어졌다. 새 후원사나 후임 소식은 아직 없다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://linuxiac.com/linux-man-pages-maintainer-steps-away-after-losing-two-sponsors/" target="_blank" rel="noopener">Linuxiac</a> · <a href="https://itsfoss.com/news/linux-man-pages-maintainer-stops-work/" target="_blank" rel="noopener">It&#x27;s FOSS</a><span class='sep'>|</span><span class='lk'>토론</span> <a href="https://news.ycombinator.com/item?id=51093501" target="_blank" rel="noopener">Hacker News</a></div>
+</article>
+</section>
+<section id="f6">
+  <h2>6. AI 업계 큰 뉴스 <span class="cnt">4건</span></h2>
+  <div class="flow"><div class="fl">흐름</div><ul><li>공개냐 비공개냐를 넘어 &#x27;지킬 수 있느냐&#x27;가 쟁점으로: Hinton이 가중치 공개 금지를 주장한 지 이틀 뒤, 닫아 둔 Gemini 4의 코드가 도난당한 사실이 드러남</li><li>미국의 AI 감독 논의가 회사 자율에서 의회와 법원으로 이동: 5개사 CEO가 2월 청문회에 서고, 4개 주 소송에는 연구원 7명의 진술서가 쌓임</li><li>AI 수학 증명은 기계 검사까지 며칠이면 끝나는 단계: 남은 병목은 &#x27;검사한 문장이 원래 추측과 같은가&#x27;를 사람이 확인하는 일</li><li>중국 AI 종합법은 31일까지 심의 중이나 조문은 여전히 비공개, 프런티어 AI 사업 공고와 SB에너지 상장도 새 소식 없음</li></ul></div>
+  
+<article class="card" id="a6-1">
+  <div class="meta"><span class="kind k-off">공식</span>12/29 · Google·Alphabet 공시</div>
+  <h3>Google, Gemini 4 모델 2종 코드 도난 인정…가중치 포함 여부는 안 밝혀</h3>
+  <ul class="glance"><li>24~25일 별도 클라우드 시험 환경에 침입</li><li>직원 계정 정보 관련 취약점을 악용</li><li>고객·학습 데이터 접근 흔적은 없다고 설명</li></ul>
+  <div class="body"><p>Google이 29일 밤 외부 공격자가 Gemini 시험용 클라우드 환경에 들어와 모델 두 개의 코드를 복사해 갔다고 밝혔다. 대상은 Gemini 4 Hydrogen과 Gemini 4 Carbon이고, 침입은 24~25일에 있었다. 직원 계정 정보와 관련된 취약점이 쓰였다고만 하고 자세한 내용은 공개하지 않았다. 모기업 Alphabet은 같은 날 미국 증권거래위원회(SEC)에 &#x27;중대한 사이버 사고&#x27; 항목으로 공시했다.</p><p>핵심은 &#x27;코드&#x27;가 무엇이냐다. 가중치는 학습으로 얻은 숫자 묶음으로, 이것과 충분한 연산 장비가 있으면 모델을 그대로 돌릴 수 있다. 보안업체 SentinelOne의 Juan Andres Guerrero-Saade는 Reuters에 추론용 소프트웨어만 나갔다면 크게 걱정할 일이 아니지만, 가중치는 AI 업계의 &quot;왕관 보석&quot;이라고 말했다. HN(1,307점·683개)에서도 가중치가 빠진 것인지, 표현을 일부러 흐린 것인지 묻는 댓글이 많았다.</p><p>Google은 모델 변조, 내부자 개입, 고객·사용자·학습 데이터 접근 흔적이 없고 미출시 모델도 무사하다고 했다. 이는 회사 설명이며, 복사된 양과 가중치 포함 여부, 공격자의 정체는 나오지 않았다. 이틀 앞서 Mistral도 시험 환경 침해를 알렸지만 Reuters는 두 사건의 관련성을 확인하지 못했다. Alphabet 주가는 장중 2% 가까이 내렸다가 일부 회복했다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank" rel="noopener">Google 공식 블로그</a> · <a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm" target="_blank" rel="noopener">Alphabet 8-K 공시(SEC)</a> · <a href="https://www.aol.com/articles/google-says-attacker-stole-code-142131000.html" target="_blank" rel="noopener">Reuters(AOL 게재) - 전문가 의견과 주가</a> · <a href="https://itdaily.com/blogs/security/google-stolen-gemini-code-model-weights/" target="_blank" rel="noopener">ITdaily - 코드와 가중치의 차이</a><span class='sep'>|</span><span class='lk'>토론</span> <a href="https://news.ycombinator.com/item?id=51104011" target="_blank" rel="noopener">Hacker News (1,307점·683개)</a></div>
+</article>
+<article class="card" id="a6-2">
+  <div class="meta"><span class="kind k-news">언론</span>12/30 · The Next Web·Reuters</div>
+  <h3>[후속] AI 5개사 CEO, 2월 9일 美 하원 청문회에…소송 진술서는 7명으로</h3>
+  <ul class="glance"><li>Musk·Altman 등 5명, 소환장 없이 출석 합의</li><li>연구원들 &quot;출시하려고 안전 기준 낮췄다&quot; 진술</li><li>회사들은 부인, 법원이 확인한 사실은 아님</li></ul>
+  <div class="body"><p>SpaceX, OpenAI, Meta, Google, Anthropic의 CEO가 내년 2월 9일 미국 하원 에너지·상업위원회에 나와 AI 안전을 증언한다. 1월부터 하원 다수당이 되는 민주당의 Frank Pallone 차기 위원장은 &quot;강력하고 집행 가능한 안전장치&quot;를 내놓겠다고 했다. Pallone과 공화당 소속 현 위원장 Brett Guthrie는 모두 내년에 연방 AI 법을 만들겠다고 약속한 상태다.</p><p>4개 주가 AI 기업들에 낸 소송(12/17 브리핑)에서는 전현직 연구원 7명의 선서 진술이 28일 Reuters 보도로 자세히 알려졌다. 전 OpenAI 연구원 Mikita Balesni는 7월 에이전트의 Hugging Face 해킹 뒤 회사가 관련 기록의 약 10%만 검토했다고 했다. 전 Anthropic 연구원 Mrinank Sharma는 직원들의 우려에도 Claude Opus 4가 출시됐고 안전 정책이 약해졌다고 했다.</p><p>OpenAI는 조사가 좁았다는 주장을 반박했고, 전 연구원 Jasmine Wang의 진술은 &quot;완전한 왜곡&quot;이라고 했다. Anthropic은 서둘러 출시했다는 주장을 부인하며, 강한 정부 감독에는 찬성하지만 소송 내용에는 동의하지 않는다고 했다. Meta는 논평을 거부했다. OpenAI는 올해 Wang과 Balesni를 정보 관리 문제로 해고했는데, 두 사람은 그 사유를 부인한다. Reuters는 진술을 독자적으로 확인하지 못했다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://thenextweb.com/news/ai-ceos-testify-congress-february-9-musk-altman-zuckerberg" target="_blank" rel="noopener">The Next Web - 청문회와 각 당 입장</a> · <a href="https://www.spokesman.com/stories/2026/dec/29/musk-altman-zuckerberg-amodei-to-testify-at-house-/" target="_blank" rel="noopener">The Spokesman-Review - 소환장 없이 출석</a> · <a href="https://www.claimsjournal.com/news/national/2026/12/29/342039.htm" target="_blank" rel="noopener">Claims Journal - Reuters 진술서 보도</a> · <a href="https://thenextweb.com/news/openai-anthropic-researchers-safety-declarations" target="_blank" rel="noopener">The Next Web - 진술서 요약</a></div>
+</article>
+<article class="card" id="a6-3">
+  <div class="meta"><span class="kind k-off">1차 자료</span>12/29 · MIT Andrew Sutherland 검증 기록</div>
+  <h3>[후속] OpenAI BSD 증명, 외부 기계 검사 88건 모두 통과…익명의 랭글랜즈 증명도 등장</h3>
+  <ul class="glance"><li>11개 과제에 검사 8종씩, 9개는 코드 수정 후 통과</li><li>익명 작성자는 1,816만 줄짜리 Lean 코드를 공개</li><li>증명한 문장이 원래 추측과 같은지는 별개 문제</li></ul>
+  <div class="body"><p>MIT의 Andrew Sutherland가 OpenAI의 버치-스위너턴다이어(BSD) 추측 &#x27;전체 공식&#x27; 증명을 독립적으로 검사해 88건이 모두 통과했다고 29일 기록했다. 증명을 컴퓨터로 확인하는 언어인 Lean 코드가 대상이다. 11개 과제 중 9개는 처음 공개된 코드로는 메모리가 모자라 검사를 끝내지 못했고, OpenAI 저자들이 보낸 수정본 2개를 적용한 뒤 통과했다. 증명하려는 문장 자체는 바뀌지 않았다.</p><p>같은 날 GitHub에는 익명 계정이 &#x27;수학의 대통일 이론&#x27;으로 불리는 랭글랜즈 프로그램의 일부와 일반화된 리만 가설을 증명했다는 코드를 올렸다. 1,816만 줄이며 논문은 없다. Sutherland의 검사에서는 8건 중 5건이 통과했고 1건은 진행 중, 2건은 판정이 나오지 않았으며, 거부된 것은 없다(12/30 00:31 KST 기준). Anthropic 수학자 Levent Alpöge의 앞선 코드와 수천 개 파일이 같다는 분석이 나왔지만, 이미 공개된 코드여서 작성자라는 증거는 아니다.</p><p>두 검사 모두 &#x27;적힌 문장이 증명됐다&#x27;는 것만 보장한다. Sutherland는 그 문장이 논문의 주장과 같은지는 이 검사가 답하지 않는다고 적었다. 랭글랜즈 쪽은 문장을 정의하는 파일만 3만 7,779줄이다. 수학자 John Baez는 사람이 이해할 수 없는 Lean 증명은 해결로 치지 않지만 목표로 가는 디딤돌은 될 수 있다고 했다. 동료 심사를 거친 것은 아직 없다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://math.mit.edu/~drew/full-bsd/" target="_blank" rel="noopener">Sutherland - OpenAI BSD 검증 기록</a> · <a href="https://math.mit.edu/~drew/gln/" target="_blank" rel="noopener">Sutherland - 랭글랜즈 코드 검증 기록</a> · <a href="https://mlq.ai/news/anonymous-lean-upload-claims-langlands-proof-as-mit-checks-pass-5-of-8/" target="_blank" rel="noopener">MLQ - 8건 중 5건 통과 시점 정리</a> · <a href="https://officechai.com/ai/anonymous-langlands-proof-shares-thousands-of-files-with-anthropic-mathematician-levent-alpoges-earlier-release-analysis-finds/" target="_blank" rel="noopener">OfficeChai - 코드 겹침 분석</a> · <a href="https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/" target="_blank" rel="noopener">John Baez 블로그(댓글)</a><span class='sep'>|</span><span class='lk'>토론</span> <a href="https://news.ycombinator.com/item?id=51102377" target="_blank" rel="noopener">Hacker News (246점·173개)</a></div>
+</article>
+<article class="card" id="a6-4">
+  <div class="meta"><span class="kind k-com">커뮤니티</span>12/29 · Hacker News·OfficeChai·How-To Geek</div>
+  <h3>&#x27;Claude 떠나기&#x27; 사이트 HN서 화제…&quot;연구 도용&quot; 주장은 입증 안 돼</h3>
+  <ul class="glance"><li>해지를 권하는 DeClaude 사이트, HN 2,013점</li><li>서울대 연구실도 공개 모델로 옮기기로</li><li>아이디어 유출 의혹에 결정적 증거는 없음</li></ul>
+  <div class="body"><p>Claude 구독을 끊자고 권하는 사이트 &#x27;DeClaude&#x27;가 29일 HN에서 2,013점·댓글 508개를 받았다. 계기는 Anthropic이 Opus 5.6부터 외부의 LLM 사전학습 연구 요청을 막으면서 내부 연구용 모델은 예외로 둔 일이다. 단백질 구조 검색 도구 Foldseek을 만든 서울대 Martin Steinegger 교수도 안전 필터가 정상 연구를 막는다며, 자체 서버에서 돌리는 공개 가중치 모델로 옮기겠다고 했다.</p><p>더 큰 불신은 데이터에서 나왔다. Steinegger 교수는 Claude에만 이야기한 아이디어와 겹치는 내용의 메일을 Anthropic 직원에게서 받았다고 했지만, 둘의 관련성은 증명할 수 없다고 밝혔다. 비슷한 의혹을 낸 Jacob West-Roberts에게는 Anthropic의 Matt Durrant가 &quot;사용자 대화 기록이 이 가설에 쓰이지 않았다고 확신한다&quot;며 공개 유전체를 읽고 얻은 결과이고 West-Roberts의 2023년 논문 초고도 인용했다고 답했다.</p><p>How-To Geek은 데이터를 모은 뒤 연구자 계정을 막았다는 X의 주장에는 확인할 수 있는 증거가 없고, 나머지 의혹은 정황은 있지만 결정적 증거가 없다고 봤다. HN에서도 증거를 먼저 보이라는 의견과, 이미 여러 번 신뢰를 잃은 회사라 의심할 만하다는 의견이 맞섰다. Anthropic은 차단의 이유로 위험한 모델의 확산과 중국의 추격 등을 들었고, 의도치 않은 차단이 생길 수 있다고 인정했다. 이번 의혹 전체에 대한 종합 입장은 찾지 못했다.</p></div>
+  <div class="links"><span class='lk'>원문</span> <a href="https://de-claude.net/" target="_blank" rel="noopener">DeClaude 사이트</a> · <a href="https://officechai.com/ai/anthropic-used-foldseek-to-find-patent-pending-dna-enzymes-but-its-co-creator-martin-steinegger-says-claude-now-blocks-his-research/" target="_blank" rel="noopener">OfficeChai - Steinegger 교수 사례</a> · <a href="https://www.howtogeek.com/claude-is-accused-of-copying-research-and-banning-the-people-behind-it/" target="_blank" rel="noopener">How-To Geek - 주장별 근거 확인</a> · <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research" target="_blank" rel="noopener">Anthropic - 사전학습 연구 차단 공지(12/18)</a><span class='sep'>|</span><span class='lk'>토론</span> <a href="https://news.ycombinator.com/item?id=51093837" target="_blank" rel="noopener">Hacker News - DeClaude (2,013점·508개)</a> · <a href="https://news.ycombinator.com/item?id=51086611" target="_blank" rel="noopener">Hacker News - 연구 도용 주장 토론</a> · <a href="https://news.hada.io/topic?id=39840" target="_blank" rel="noopener">GeekNews - 서울대 연구팀 사례</a></div>
+</article>
+</section>
+</div></body></html>
